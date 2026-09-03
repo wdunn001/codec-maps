@@ -1,0 +1,18 @@
+# Map files are content-addressed artifacts. Their sha256 is published in
+# index.json and pinned by clients through @codecai/web's loadMap({url, hash}),
+# which throws TokenizerMapHashMismatchError when the bytes differ.
+#
+# Git's end-of-line conversion is therefore not cosmetic here. A contributor on
+# Windows with core.autocrlf=true checks out LF blobs as CRLF, and any hash
+# computed from that working tree is wrong for every other consumer. Measured
+# on maps/qwen/qwen2.json: 6,422,737 bytes and 62c2f94f... as stored, against
+# 6,725,872 bytes and 199f3377... after CRLF conversion.
+#
+# `-text` tells git to store and check these out byte for byte on every
+# platform, so a hash taken from the working tree always matches the published
+# artifact.
+*.json -text
+
+# The generated registry documents carry the same requirement.
+/index.json -text
+/aliases.json -text

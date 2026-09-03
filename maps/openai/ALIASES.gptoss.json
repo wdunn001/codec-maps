@@ -1,0 +1,5 @@
+{
+  "openai/gpt-oss": "openai/o200k_harmony",
+  "openai/gpt-oss-20b": "openai/o200k_harmony",
+  "openai/gpt-oss-120b": "openai/o200k_harmony"
+}

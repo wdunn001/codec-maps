@@ -22,7 +22,7 @@ import { readFile, readdir, writeFile } from 'node:fs/promises';
 import { join, relative } from 'node:path';
 import { argv, cwd, exit } from 'node:process';
 
-import { compilePreTokenizerRegex } from '../../Project Codec/Codec/packages/maps-cli/src/compile-pretok.ts';
+import { compilePreTokenizerRegex } from '../../Codec/packages/maps-cli/src/compile-pretok.ts';
 
 const ROOT = cwd();
 const MAPS_DIR = join(ROOT, 'maps');
@@ -121,7 +121,10 @@ async function main(): Promise<void> {
 
   console.log('\n=== skipped ===');
   for (const s of skipped) {
-    console.log(`  ${s.id.padEnd(28)} ${s.reason}`);
+    // `s.id` is undefined for non-TokenizerMap JSON files under maps/ (the
+    // GOLDEN.*.json / ALIASES.*.json helper fixtures this walk also picks
+    // up, since it matches every *.json under maps/, not just map files).
+    console.log(`  ${(s.id ?? s.file).padEnd(28)} ${s.reason}`);
   }
   console.log(`${skipped.length} maps skipped`);
 

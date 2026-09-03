@@ -1,0 +1,8601 @@
+{
+  "model": "meta-llama/llama-4",
+  "source_hf_id": "unsloth/Llama-4-Scout-17B-16E-Instruct",
+  "source_note": "meta-llama/Llama-4-Scout-17B-16E-Instruct is gated on HuggingFace with no token available. Its tokenizer.json is byte-for-byte identical in structure to the unsloth mirror used here (same 200000-entry base BPE vocab, same 1135 added/special tokens, same pre_tokenizer regex). Reference IDs below come from the mirror via huggingface/tokenizers.",
+  "tokenizer_lib": "huggingface/tokenizers",
+  "add_special_tokens": false,
+  "samples": [
+    {
+      "text": "Hello, world!",
+      "ids": [
+        19873,
+        24,
+        3817,
+        13
+      ],
+      "kind": "corpus"
+    },
+    {
+      "text": "The quick brown fox jumps over the lazy dog.",
+      "ids": [
+        954,
+        7202,
+        27756,
+        92637,
+        67072,
+        1278,
+        290,
+        37463,
+        10877,
+        26
+      ],
+      "kind": "corpus"
+    },
+    {
+      "text": "1 + 1 = 2",
+      "ids": [
+        29,
+        584,
+        220,
+        29,
+        319,
+        220,
+        30
+      ],
+      "kind": "corpus"
+    },
+    {
+      "text": "Multiple   spaces   between   words.",
+      "ids": [
+        39057,
+        256,
+        15174,
+        256,
+        1867,
+        256,
+        6631,
+        26
+      ],
+      "kind": "corpus"
+    },
+    {
+      "text": "Tabs\tand\tnewlines\nlive\nhere",
+      "ids": [
+        51195,
+        103956,
+        19790,
+        12073,
+        198,
+        44262,
+        198,
+        13951
+      ],
+      "kind": "corpus"
+    },
+    {
+      "text": "",
+      "ids": [],
+      "kind": "corpus"
+    },
+    {
+      "text": " ",
+      "ids": [
+        220
+      ],
+      "kind": "corpus"
+    },
+    {
+      "text": "  leading and trailing  ",
+      "ids": [
+        220,
+        10855,
+        341,
+        51110,
+        256
+      ],
+      "kind": "corpus"
+    },
+    {
+      "text": "def add(a, b):\n    return a + b",
+      "ids": [
+        1251,
+        1208,
+        5134,
+        24,
+        297,
+        1960,
+        277,
+        677,
+        262,
+        584,
+        297
+      ],
+      "kind": "corpus"
+    },
+    {
+      "text": "const x = arr.map((n) => n * 2);",
+      "ids": [
+        1774,
+        831,
+        319,
+        3900,
+        9243,
+        2378,
+        90,
+        21,
+        928,
+        307,
+        492,
+        220,
+        30,
+        2068
+      ],
+      "kind": "corpus"
+    },
+    {
+      "text": "SELECT * FROM users WHERE id = 42;",
+      "ids": [
+        9145,
+        492,
+        9344,
+        6755,
+        12115,
+        1182,
+        319,
+        220,
+        3763,
+        39
+      ],
+      "kind": "corpus"
+    },
+    {
+      "text": "import { foo } from 'bar';",
+      "ids": [
+        624,
+        367,
+        31360,
+        404,
+        610,
+        481,
+        2693,
+        14841
+      ],
+      "kind": "corpus"
+    },
+    {
+      "text": "if __name__ == '__main__':\n    main()",
+      "ids": [
+        364,
+        3251,
+        946,
+        766,
+        1062,
+        33403,
+        7861,
+        46627,
+        277,
+        3081,
+        504
+      ],
+      "kind": "corpus"
+    },
+    {
+      "text": "!@#$%^&*()_+-=[]{}|;':\",./<>?`~",
+      "ids": [
+        13,
+        44,
+        88270,
+        161917,
+        18,
+        22,
+        504,
+        75,
+        30396,
+        117858,
+        14488,
+        104,
+        39,
+        2910,
+        706,
+        3151,
+        43685,
+        43,
+        76,
+        106
+      ],
+      "kind": "corpus"
+    },
+    {
+      "text": "...what?!?! \"He said it.\"",
+      "ids": [
+        1043,
+        16033,
+        51673,
+        51673,
+        392,
+        2401,
+        3096,
+        536,
+        4743
+      ],
+      "kind": "corpus"
+    },
+    {
+      "text": "Café résumé naïve façade",
+      "ids": [
+        47,
+        1959,
+        397,
+        143987,
+        1181,
+        164301,
+        176019
+      ],
+      "kind": "corpus"
+    },
+    {
+      "text": "日本語のテキスト",
+      "ids": [
+        21764,
+        16728,
+        1169,
+        169866
+      ],
+      "kind": "corpus"
+    },
+    {
+      "text": "한국어 텍스트",
+      "ids": [
+        40832,
+        3824,
+        180515
+      ],
+      "kind": "corpus"
+    },
+    {
+      "text": "你好,世界",
+      "ids": [
+        5098,
+        4219,
+        24,
+        14287
+      ],
+      "kind": "corpus"
+    },
+    {
+      "text": "Привет, мир",
+      "ids": [
+        10815,
+        3524,
+        24,
+        33701
+      ],
+      "kind": "corpus"
+    },
+    {
+      "text": "مرحبا بالعالم",
+      "ids": [
+        17224,
+        2307,
+        57896,
+        12996,
+        35935,
+        850
+      ],
+      "kind": "corpus"
+    },
+    {
+      "text": "שלום עולם",
+      "ids": [
+        126310,
+        25906,
+        9449,
+        81880
+      ],
+      "kind": "corpus"
+    },
+    {
+      "text": "🚀 launch",
+      "ids": [
+        114590,
+        222,
+        17110
+      ],
+      "kind": "corpus"
+    },
+    {
+      "text": "🎉🎊✨ party time",
+      "ids": [
+        115748,
+        231,
+        115748,
+        232,
+        24833,
+        114,
+        12537,
+        1232
+      ],
+      "kind": "corpus"
+    },
+    {
+      "text": "Family: 👨‍👩‍👧‍👦",
+      "ids": [
+        24400,
+        38,
+        45843,
+        114,
+        12817,
+        65906,
+        115,
+        12817,
+        65906,
+        113,
+        12817,
+        65906,
+        112
+      ],
+      "kind": "corpus"
+    },
+    {
+      "text": "Skin tones: 👋🏽 hello",
+      "ids": [
+        63443,
+        85971,
+        38,
+        135703,
+        73601,
+        134,
+        47244
+      ],
+      "kind": "corpus"
+    },
+    {
+      "text": "Explain the second law of thermodynamics in one sentence.",
+      "ids": [
+        51015,
+        290,
+        2432,
+        5206,
+        323,
+        90029,
+        310,
+        1085,
+        17705,
+        26
+      ],
+      "kind": "corpus"
+    },
+    {
+      "text": "Write a Python function that returns the nth Fibonacci number.",
+      "ids": [
+        10064,
+        262,
+        13940,
+        1023,
+        511,
+        7390,
+        290,
+        64114,
+        75714,
+        1416,
+        26
+      ],
+      "kind": "corpus"
+    },
+    {
+      "text": "Translate 'good morning' to Japanese, French, and Arabic.",
+      "ids": [
+        48411,
+        481,
+        23011,
+        17256,
+        19,
+        328,
+        21572,
+        24,
+        17025,
+        24,
+        341,
+        72554,
+        26
+      ],
+      "kind": "corpus"
+    },
+    {
+      "text": "Summarize this article: ...",
+      "ids": [
+        108056,
+        126486,
+        544,
+        6941,
+        38,
+        2599
+      ],
+      "kind": "corpus"
+    },
+    {
+      "text": "AAAAAAAAAA",
+      "ids": [
+        79844,
+        6285
+      ],
+      "kind": "corpus"
+    },
+    {
+      "text": "abcabcabcabcabc",
+      "ids": [
+        23358,
+        23358,
+        23358,
+        23358,
+        23358
+      ],
+      "kind": "corpus"
+    },
+    {
+      "text": "the the the the the",
+      "ids": [
+        2375,
+        290,
+        290,
+        290,
+        290
+      ],
+      "kind": "corpus"
+    },
+    {
+      "text": "Q: What's 2+2?\nA: 4: easy! 🎯",
+      "ids": [
+        61,
+        38,
+        57065,
+        220,
+        30,
+        23,
+        30,
+        1044,
+        45,
+        38,
+        220,
+        32,
+        38,
+        7024,
+        13,
+        129170,
+        120
+      ],
+      "kind": "corpus"
+    },
+    {
+      "text": "TODO(user): fix #1234 before 2026-05-06",
+      "ids": [
+        39557,
+        8696,
+        2513,
+        9461,
+        919,
+        7235,
+        32,
+        3020,
+        220,
+        837,
+        34,
+        25,
+        2253,
+        25,
+        2561
+      ],
+      "kind": "corpus"
+    },
+    {
+      "text": "<|begin_of_text|>",
+      "ids": [
+        200000
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|end_of_text|>",
+      "ids": [
+        200001
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|fim_prefix|>",
+      "ids": [
+        200002
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|fim_middle|>",
+      "ids": [
+        200003
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|fim_suffix|>",
+      "ids": [
+        200004
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|header_start|>",
+      "ids": [
+        200005
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|header_end|>",
+      "ids": [
+        200006
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|eom|>",
+      "ids": [
+        200007
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|eot|>",
+      "ids": [
+        200008
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|step|>",
+      "ids": [
+        200009
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_0|>",
+      "ids": [
+        200010
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_1|>",
+      "ids": [
+        200011
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_2|>",
+      "ids": [
+        200012
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_3|>",
+      "ids": [
+        200013
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_4|>",
+      "ids": [
+        200014
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_5|>",
+      "ids": [
+        200015
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|python_start|>",
+      "ids": [
+        200016
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|python_end|>",
+      "ids": [
+        200017
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|finetune_right_pad|>",
+      "ids": [
+        200018
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_6|>",
+      "ids": [
+        200019
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_7|>",
+      "ids": [
+        200020
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_8|>",
+      "ids": [
+        200021
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_9|>",
+      "ids": [
+        200022
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_10|>",
+      "ids": [
+        200023
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_11|>",
+      "ids": [
+        200024
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_12|>",
+      "ids": [
+        200025
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_13|>",
+      "ids": [
+        200026
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_14|>",
+      "ids": [
+        200027
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_15|>",
+      "ids": [
+        200028
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_16|>",
+      "ids": [
+        200029
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_17|>",
+      "ids": [
+        200030
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_18|>",
+      "ids": [
+        200031
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_19|>",
+      "ids": [
+        200032
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_20|>",
+      "ids": [
+        200033
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_21|>",
+      "ids": [
+        200034
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_22|>",
+      "ids": [
+        200035
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_23|>",
+      "ids": [
+        200036
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_24|>",
+      "ids": [
+        200037
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_25|>",
+      "ids": [
+        200038
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_26|>",
+      "ids": [
+        200039
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_27|>",
+      "ids": [
+        200040
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_28|>",
+      "ids": [
+        200041
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_29|>",
+      "ids": [
+        200042
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_30|>",
+      "ids": [
+        200043
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_31|>",
+      "ids": [
+        200044
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_32|>",
+      "ids": [
+        200045
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_33|>",
+      "ids": [
+        200046
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_34|>",
+      "ids": [
+        200047
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_35|>",
+      "ids": [
+        200048
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_36|>",
+      "ids": [
+        200049
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_37|>",
+      "ids": [
+        200050
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_38|>",
+      "ids": [
+        200051
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_39|>",
+      "ids": [
+        200052
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_40|>",
+      "ids": [
+        200053
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_41|>",
+      "ids": [
+        200054
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_42|>",
+      "ids": [
+        200055
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_43|>",
+      "ids": [
+        200056
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_44|>",
+      "ids": [
+        200057
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_45|>",
+      "ids": [
+        200058
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_46|>",
+      "ids": [
+        200059
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_47|>",
+      "ids": [
+        200060
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_48|>",
+      "ids": [
+        200061
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_49|>",
+      "ids": [
+        200062
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_50|>",
+      "ids": [
+        200063
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_51|>",
+      "ids": [
+        200064
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_52|>",
+      "ids": [
+        200065
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_53|>",
+      "ids": [
+        200066
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_54|>",
+      "ids": [
+        200067
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_55|>",
+      "ids": [
+        200068
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_56|>",
+      "ids": [
+        200069
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_57|>",
+      "ids": [
+        200070
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_58|>",
+      "ids": [
+        200071
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_59|>",
+      "ids": [
+        200072
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_60|>",
+      "ids": [
+        200073
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_61|>",
+      "ids": [
+        200074
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_62|>",
+      "ids": [
+        200075
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_63|>",
+      "ids": [
+        200076
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_64|>",
+      "ids": [
+        200077
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_65|>",
+      "ids": [
+        200078
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_66|>",
+      "ids": [
+        200079
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|image_start|>",
+      "ids": [
+        200080
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|image_end|>",
+      "ids": [
+        200081
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_0|>",
+      "ids": [
+        200082
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1|>",
+      "ids": [
+        200083
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|tile_x_separator|>",
+      "ids": [
+        200084
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|tile_y_separator|>",
+      "ids": [
+        200085
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_2|>",
+      "ids": [
+        200086
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_3|>",
+      "ids": [
+        200087
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_4|>",
+      "ids": [
+        200088
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_5|>",
+      "ids": [
+        200089
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|image|>",
+      "ids": [
+        200090
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_6|>",
+      "ids": [
+        200091
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|patch|>",
+      "ids": [
+        200092
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_7|>",
+      "ids": [
+        200093
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_8|>",
+      "ids": [
+        200094
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_9|>",
+      "ids": [
+        200095
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_10|>",
+      "ids": [
+        200096
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_11|>",
+      "ids": [
+        200097
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_12|>",
+      "ids": [
+        200098
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_13|>",
+      "ids": [
+        200099
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_14|>",
+      "ids": [
+        200100
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_15|>",
+      "ids": [
+        200101
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_16|>",
+      "ids": [
+        200102
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_17|>",
+      "ids": [
+        200103
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_18|>",
+      "ids": [
+        200104
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_19|>",
+      "ids": [
+        200105
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_20|>",
+      "ids": [
+        200106
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_21|>",
+      "ids": [
+        200107
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_22|>",
+      "ids": [
+        200108
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_23|>",
+      "ids": [
+        200109
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_24|>",
+      "ids": [
+        200110
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_25|>",
+      "ids": [
+        200111
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_26|>",
+      "ids": [
+        200112
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_27|>",
+      "ids": [
+        200113
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_28|>",
+      "ids": [
+        200114
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_29|>",
+      "ids": [
+        200115
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_30|>",
+      "ids": [
+        200116
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_31|>",
+      "ids": [
+        200117
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_32|>",
+      "ids": [
+        200118
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_33|>",
+      "ids": [
+        200119
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_34|>",
+      "ids": [
+        200120
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_35|>",
+      "ids": [
+        200121
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_36|>",
+      "ids": [
+        200122
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_37|>",
+      "ids": [
+        200123
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_38|>",
+      "ids": [
+        200124
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_39|>",
+      "ids": [
+        200125
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_40|>",
+      "ids": [
+        200126
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_41|>",
+      "ids": [
+        200127
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_42|>",
+      "ids": [
+        200128
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_43|>",
+      "ids": [
+        200129
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_44|>",
+      "ids": [
+        200130
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_45|>",
+      "ids": [
+        200131
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_46|>",
+      "ids": [
+        200132
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_47|>",
+      "ids": [
+        200133
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_48|>",
+      "ids": [
+        200134
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_49|>",
+      "ids": [
+        200135
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_50|>",
+      "ids": [
+        200136
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_51|>",
+      "ids": [
+        200137
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_52|>",
+      "ids": [
+        200138
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_53|>",
+      "ids": [
+        200139
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_54|>",
+      "ids": [
+        200140
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_55|>",
+      "ids": [
+        200141
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_56|>",
+      "ids": [
+        200142
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_57|>",
+      "ids": [
+        200143
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_58|>",
+      "ids": [
+        200144
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_59|>",
+      "ids": [
+        200145
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_60|>",
+      "ids": [
+        200146
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_61|>",
+      "ids": [
+        200147
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_62|>",
+      "ids": [
+        200148
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_63|>",
+      "ids": [
+        200149
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_64|>",
+      "ids": [
+        200150
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_65|>",
+      "ids": [
+        200151
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_66|>",
+      "ids": [
+        200152
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_67|>",
+      "ids": [
+        200153
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_68|>",
+      "ids": [
+        200154
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_69|>",
+      "ids": [
+        200155
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_70|>",
+      "ids": [
+        200156
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_71|>",
+      "ids": [
+        200157
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_72|>",
+      "ids": [
+        200158
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_73|>",
+      "ids": [
+        200159
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_74|>",
+      "ids": [
+        200160
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_75|>",
+      "ids": [
+        200161
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_76|>",
+      "ids": [
+        200162
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_77|>",
+      "ids": [
+        200163
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_78|>",
+      "ids": [
+        200164
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_79|>",
+      "ids": [
+        200165
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_80|>",
+      "ids": [
+        200166
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_81|>",
+      "ids": [
+        200167
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_82|>",
+      "ids": [
+        200168
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_83|>",
+      "ids": [
+        200169
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_84|>",
+      "ids": [
+        200170
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_85|>",
+      "ids": [
+        200171
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_86|>",
+      "ids": [
+        200172
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_87|>",
+      "ids": [
+        200173
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_88|>",
+      "ids": [
+        200174
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_89|>",
+      "ids": [
+        200175
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_90|>",
+      "ids": [
+        200176
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_91|>",
+      "ids": [
+        200177
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_92|>",
+      "ids": [
+        200178
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_93|>",
+      "ids": [
+        200179
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_94|>",
+      "ids": [
+        200180
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_95|>",
+      "ids": [
+        200181
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_96|>",
+      "ids": [
+        200182
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_97|>",
+      "ids": [
+        200183
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_98|>",
+      "ids": [
+        200184
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_99|>",
+      "ids": [
+        200185
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_100|>",
+      "ids": [
+        200186
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_101|>",
+      "ids": [
+        200187
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_102|>",
+      "ids": [
+        200188
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_103|>",
+      "ids": [
+        200189
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_104|>",
+      "ids": [
+        200190
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_105|>",
+      "ids": [
+        200191
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_106|>",
+      "ids": [
+        200192
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_107|>",
+      "ids": [
+        200193
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_108|>",
+      "ids": [
+        200194
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_109|>",
+      "ids": [
+        200195
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_110|>",
+      "ids": [
+        200196
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_111|>",
+      "ids": [
+        200197
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_112|>",
+      "ids": [
+        200198
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_113|>",
+      "ids": [
+        200199
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_114|>",
+      "ids": [
+        200200
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_115|>",
+      "ids": [
+        200201
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_116|>",
+      "ids": [
+        200202
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_117|>",
+      "ids": [
+        200203
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_118|>",
+      "ids": [
+        200204
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_119|>",
+      "ids": [
+        200205
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_120|>",
+      "ids": [
+        200206
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_121|>",
+      "ids": [
+        200207
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_122|>",
+      "ids": [
+        200208
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_123|>",
+      "ids": [
+        200209
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_124|>",
+      "ids": [
+        200210
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_125|>",
+      "ids": [
+        200211
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_126|>",
+      "ids": [
+        200212
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_127|>",
+      "ids": [
+        200213
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_128|>",
+      "ids": [
+        200214
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_129|>",
+      "ids": [
+        200215
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_130|>",
+      "ids": [
+        200216
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_131|>",
+      "ids": [
+        200217
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_132|>",
+      "ids": [
+        200218
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_133|>",
+      "ids": [
+        200219
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_134|>",
+      "ids": [
+        200220
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_135|>",
+      "ids": [
+        200221
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_136|>",
+      "ids": [
+        200222
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_137|>",
+      "ids": [
+        200223
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_138|>",
+      "ids": [
+        200224
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_139|>",
+      "ids": [
+        200225
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_140|>",
+      "ids": [
+        200226
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_141|>",
+      "ids": [
+        200227
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_142|>",
+      "ids": [
+        200228
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_143|>",
+      "ids": [
+        200229
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_144|>",
+      "ids": [
+        200230
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_145|>",
+      "ids": [
+        200231
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_146|>",
+      "ids": [
+        200232
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_147|>",
+      "ids": [
+        200233
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_148|>",
+      "ids": [
+        200234
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_149|>",
+      "ids": [
+        200235
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_150|>",
+      "ids": [
+        200236
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_151|>",
+      "ids": [
+        200237
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_152|>",
+      "ids": [
+        200238
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_153|>",
+      "ids": [
+        200239
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_154|>",
+      "ids": [
+        200240
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_155|>",
+      "ids": [
+        200241
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_156|>",
+      "ids": [
+        200242
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_157|>",
+      "ids": [
+        200243
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_158|>",
+      "ids": [
+        200244
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_159|>",
+      "ids": [
+        200245
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_160|>",
+      "ids": [
+        200246
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_161|>",
+      "ids": [
+        200247
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_162|>",
+      "ids": [
+        200248
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_163|>",
+      "ids": [
+        200249
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_164|>",
+      "ids": [
+        200250
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_165|>",
+      "ids": [
+        200251
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_166|>",
+      "ids": [
+        200252
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_167|>",
+      "ids": [
+        200253
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_168|>",
+      "ids": [
+        200254
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_169|>",
+      "ids": [
+        200255
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_170|>",
+      "ids": [
+        200256
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_171|>",
+      "ids": [
+        200257
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_172|>",
+      "ids": [
+        200258
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_173|>",
+      "ids": [
+        200259
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_174|>",
+      "ids": [
+        200260
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_175|>",
+      "ids": [
+        200261
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_176|>",
+      "ids": [
+        200262
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_177|>",
+      "ids": [
+        200263
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_178|>",
+      "ids": [
+        200264
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_179|>",
+      "ids": [
+        200265
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_180|>",
+      "ids": [
+        200266
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_181|>",
+      "ids": [
+        200267
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_182|>",
+      "ids": [
+        200268
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_183|>",
+      "ids": [
+        200269
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_184|>",
+      "ids": [
+        200270
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_185|>",
+      "ids": [
+        200271
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_186|>",
+      "ids": [
+        200272
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_187|>",
+      "ids": [
+        200273
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_188|>",
+      "ids": [
+        200274
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_189|>",
+      "ids": [
+        200275
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_190|>",
+      "ids": [
+        200276
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_191|>",
+      "ids": [
+        200277
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_192|>",
+      "ids": [
+        200278
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_193|>",
+      "ids": [
+        200279
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_194|>",
+      "ids": [
+        200280
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_195|>",
+      "ids": [
+        200281
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_196|>",
+      "ids": [
+        200282
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_197|>",
+      "ids": [
+        200283
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_198|>",
+      "ids": [
+        200284
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_199|>",
+      "ids": [
+        200285
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_200|>",
+      "ids": [
+        200286
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_201|>",
+      "ids": [
+        200287
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_202|>",
+      "ids": [
+        200288
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_203|>",
+      "ids": [
+        200289
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_204|>",
+      "ids": [
+        200290
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_205|>",
+      "ids": [
+        200291
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_206|>",
+      "ids": [
+        200292
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_207|>",
+      "ids": [
+        200293
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_208|>",
+      "ids": [
+        200294
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_209|>",
+      "ids": [
+        200295
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_210|>",
+      "ids": [
+        200296
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_211|>",
+      "ids": [
+        200297
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_212|>",
+      "ids": [
+        200298
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_213|>",
+      "ids": [
+        200299
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_214|>",
+      "ids": [
+        200300
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_215|>",
+      "ids": [
+        200301
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_216|>",
+      "ids": [
+        200302
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_217|>",
+      "ids": [
+        200303
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_218|>",
+      "ids": [
+        200304
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_219|>",
+      "ids": [
+        200305
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_220|>",
+      "ids": [
+        200306
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_221|>",
+      "ids": [
+        200307
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_222|>",
+      "ids": [
+        200308
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_223|>",
+      "ids": [
+        200309
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_224|>",
+      "ids": [
+        200310
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_225|>",
+      "ids": [
+        200311
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_226|>",
+      "ids": [
+        200312
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_227|>",
+      "ids": [
+        200313
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_228|>",
+      "ids": [
+        200314
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_229|>",
+      "ids": [
+        200315
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_230|>",
+      "ids": [
+        200316
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_231|>",
+      "ids": [
+        200317
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_232|>",
+      "ids": [
+        200318
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_233|>",
+      "ids": [
+        200319
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_234|>",
+      "ids": [
+        200320
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_235|>",
+      "ids": [
+        200321
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_236|>",
+      "ids": [
+        200322
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_237|>",
+      "ids": [
+        200323
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_238|>",
+      "ids": [
+        200324
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_239|>",
+      "ids": [
+        200325
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_240|>",
+      "ids": [
+        200326
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_241|>",
+      "ids": [
+        200327
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_242|>",
+      "ids": [
+        200328
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_243|>",
+      "ids": [
+        200329
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_244|>",
+      "ids": [
+        200330
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_245|>",
+      "ids": [
+        200331
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_246|>",
+      "ids": [
+        200332
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_247|>",
+      "ids": [
+        200333
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_248|>",
+      "ids": [
+        200334
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_249|>",
+      "ids": [
+        200335
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_250|>",
+      "ids": [
+        200336
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_251|>",
+      "ids": [
+        200337
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_252|>",
+      "ids": [
+        200338
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_253|>",
+      "ids": [
+        200339
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_254|>",
+      "ids": [
+        200340
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_255|>",
+      "ids": [
+        200341
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_256|>",
+      "ids": [
+        200342
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_257|>",
+      "ids": [
+        200343
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_258|>",
+      "ids": [
+        200344
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_259|>",
+      "ids": [
+        200345
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_260|>",
+      "ids": [
+        200346
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_261|>",
+      "ids": [
+        200347
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_262|>",
+      "ids": [
+        200348
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_263|>",
+      "ids": [
+        200349
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_264|>",
+      "ids": [
+        200350
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_265|>",
+      "ids": [
+        200351
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_266|>",
+      "ids": [
+        200352
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_267|>",
+      "ids": [
+        200353
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_268|>",
+      "ids": [
+        200354
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_269|>",
+      "ids": [
+        200355
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_270|>",
+      "ids": [
+        200356
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_271|>",
+      "ids": [
+        200357
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_272|>",
+      "ids": [
+        200358
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_273|>",
+      "ids": [
+        200359
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_274|>",
+      "ids": [
+        200360
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_275|>",
+      "ids": [
+        200361
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_276|>",
+      "ids": [
+        200362
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_277|>",
+      "ids": [
+        200363
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_278|>",
+      "ids": [
+        200364
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_279|>",
+      "ids": [
+        200365
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_280|>",
+      "ids": [
+        200366
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_281|>",
+      "ids": [
+        200367
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_282|>",
+      "ids": [
+        200368
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_283|>",
+      "ids": [
+        200369
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_284|>",
+      "ids": [
+        200370
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_285|>",
+      "ids": [
+        200371
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_286|>",
+      "ids": [
+        200372
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_287|>",
+      "ids": [
+        200373
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_288|>",
+      "ids": [
+        200374
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_289|>",
+      "ids": [
+        200375
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_290|>",
+      "ids": [
+        200376
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_291|>",
+      "ids": [
+        200377
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_292|>",
+      "ids": [
+        200378
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_293|>",
+      "ids": [
+        200379
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_294|>",
+      "ids": [
+        200380
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_295|>",
+      "ids": [
+        200381
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_296|>",
+      "ids": [
+        200382
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_297|>",
+      "ids": [
+        200383
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_298|>",
+      "ids": [
+        200384
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_299|>",
+      "ids": [
+        200385
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_300|>",
+      "ids": [
+        200386
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_301|>",
+      "ids": [
+        200387
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_302|>",
+      "ids": [
+        200388
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_303|>",
+      "ids": [
+        200389
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_304|>",
+      "ids": [
+        200390
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_305|>",
+      "ids": [
+        200391
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_306|>",
+      "ids": [
+        200392
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_307|>",
+      "ids": [
+        200393
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_308|>",
+      "ids": [
+        200394
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_309|>",
+      "ids": [
+        200395
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_310|>",
+      "ids": [
+        200396
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_311|>",
+      "ids": [
+        200397
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_312|>",
+      "ids": [
+        200398
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_313|>",
+      "ids": [
+        200399
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_314|>",
+      "ids": [
+        200400
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_315|>",
+      "ids": [
+        200401
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_316|>",
+      "ids": [
+        200402
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_317|>",
+      "ids": [
+        200403
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_318|>",
+      "ids": [
+        200404
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_319|>",
+      "ids": [
+        200405
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_320|>",
+      "ids": [
+        200406
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_321|>",
+      "ids": [
+        200407
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_322|>",
+      "ids": [
+        200408
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_323|>",
+      "ids": [
+        200409
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_324|>",
+      "ids": [
+        200410
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_325|>",
+      "ids": [
+        200411
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_326|>",
+      "ids": [
+        200412
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_327|>",
+      "ids": [
+        200413
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_328|>",
+      "ids": [
+        200414
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_329|>",
+      "ids": [
+        200415
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_330|>",
+      "ids": [
+        200416
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_331|>",
+      "ids": [
+        200417
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_332|>",
+      "ids": [
+        200418
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_333|>",
+      "ids": [
+        200419
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_334|>",
+      "ids": [
+        200420
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_335|>",
+      "ids": [
+        200421
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_336|>",
+      "ids": [
+        200422
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_337|>",
+      "ids": [
+        200423
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_338|>",
+      "ids": [
+        200424
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_339|>",
+      "ids": [
+        200425
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_340|>",
+      "ids": [
+        200426
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_341|>",
+      "ids": [
+        200427
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_342|>",
+      "ids": [
+        200428
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_343|>",
+      "ids": [
+        200429
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_344|>",
+      "ids": [
+        200430
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_345|>",
+      "ids": [
+        200431
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_346|>",
+      "ids": [
+        200432
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_347|>",
+      "ids": [
+        200433
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_348|>",
+      "ids": [
+        200434
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_349|>",
+      "ids": [
+        200435
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_350|>",
+      "ids": [
+        200436
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_351|>",
+      "ids": [
+        200437
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_352|>",
+      "ids": [
+        200438
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_353|>",
+      "ids": [
+        200439
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_354|>",
+      "ids": [
+        200440
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_355|>",
+      "ids": [
+        200441
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_356|>",
+      "ids": [
+        200442
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_357|>",
+      "ids": [
+        200443
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_358|>",
+      "ids": [
+        200444
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_359|>",
+      "ids": [
+        200445
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_360|>",
+      "ids": [
+        200446
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_361|>",
+      "ids": [
+        200447
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_362|>",
+      "ids": [
+        200448
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_363|>",
+      "ids": [
+        200449
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_364|>",
+      "ids": [
+        200450
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_365|>",
+      "ids": [
+        200451
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_366|>",
+      "ids": [
+        200452
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_367|>",
+      "ids": [
+        200453
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_368|>",
+      "ids": [
+        200454
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_369|>",
+      "ids": [
+        200455
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_370|>",
+      "ids": [
+        200456
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_371|>",
+      "ids": [
+        200457
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_372|>",
+      "ids": [
+        200458
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_373|>",
+      "ids": [
+        200459
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_374|>",
+      "ids": [
+        200460
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_375|>",
+      "ids": [
+        200461
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_376|>",
+      "ids": [
+        200462
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_377|>",
+      "ids": [
+        200463
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_378|>",
+      "ids": [
+        200464
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_379|>",
+      "ids": [
+        200465
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_380|>",
+      "ids": [
+        200466
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_381|>",
+      "ids": [
+        200467
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_382|>",
+      "ids": [
+        200468
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_383|>",
+      "ids": [
+        200469
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_384|>",
+      "ids": [
+        200470
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_385|>",
+      "ids": [
+        200471
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_386|>",
+      "ids": [
+        200472
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_387|>",
+      "ids": [
+        200473
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_388|>",
+      "ids": [
+        200474
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_389|>",
+      "ids": [
+        200475
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_390|>",
+      "ids": [
+        200476
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_391|>",
+      "ids": [
+        200477
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_392|>",
+      "ids": [
+        200478
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_393|>",
+      "ids": [
+        200479
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_394|>",
+      "ids": [
+        200480
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_395|>",
+      "ids": [
+        200481
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_396|>",
+      "ids": [
+        200482
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_397|>",
+      "ids": [
+        200483
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_398|>",
+      "ids": [
+        200484
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_399|>",
+      "ids": [
+        200485
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_400|>",
+      "ids": [
+        200486
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_401|>",
+      "ids": [
+        200487
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_402|>",
+      "ids": [
+        200488
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_403|>",
+      "ids": [
+        200489
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_404|>",
+      "ids": [
+        200490
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_405|>",
+      "ids": [
+        200491
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_406|>",
+      "ids": [
+        200492
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_407|>",
+      "ids": [
+        200493
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_408|>",
+      "ids": [
+        200494
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_409|>",
+      "ids": [
+        200495
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_410|>",
+      "ids": [
+        200496
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_411|>",
+      "ids": [
+        200497
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_412|>",
+      "ids": [
+        200498
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_413|>",
+      "ids": [
+        200499
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_414|>",
+      "ids": [
+        200500
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_415|>",
+      "ids": [
+        200501
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_416|>",
+      "ids": [
+        200502
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_417|>",
+      "ids": [
+        200503
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_418|>",
+      "ids": [
+        200504
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_419|>",
+      "ids": [
+        200505
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_420|>",
+      "ids": [
+        200506
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_421|>",
+      "ids": [
+        200507
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_422|>",
+      "ids": [
+        200508
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_423|>",
+      "ids": [
+        200509
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_424|>",
+      "ids": [
+        200510
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_425|>",
+      "ids": [
+        200511
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_426|>",
+      "ids": [
+        200512
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_427|>",
+      "ids": [
+        200513
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_428|>",
+      "ids": [
+        200514
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_429|>",
+      "ids": [
+        200515
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_430|>",
+      "ids": [
+        200516
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_431|>",
+      "ids": [
+        200517
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_432|>",
+      "ids": [
+        200518
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_433|>",
+      "ids": [
+        200519
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_434|>",
+      "ids": [
+        200520
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_435|>",
+      "ids": [
+        200521
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_436|>",
+      "ids": [
+        200522
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_437|>",
+      "ids": [
+        200523
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_438|>",
+      "ids": [
+        200524
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_439|>",
+      "ids": [
+        200525
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_440|>",
+      "ids": [
+        200526
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_441|>",
+      "ids": [
+        200527
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_442|>",
+      "ids": [
+        200528
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_443|>",
+      "ids": [
+        200529
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_444|>",
+      "ids": [
+        200530
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_445|>",
+      "ids": [
+        200531
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_446|>",
+      "ids": [
+        200532
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_447|>",
+      "ids": [
+        200533
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_448|>",
+      "ids": [
+        200534
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_449|>",
+      "ids": [
+        200535
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_450|>",
+      "ids": [
+        200536
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_451|>",
+      "ids": [
+        200537
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_452|>",
+      "ids": [
+        200538
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_453|>",
+      "ids": [
+        200539
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_454|>",
+      "ids": [
+        200540
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_455|>",
+      "ids": [
+        200541
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_456|>",
+      "ids": [
+        200542
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_457|>",
+      "ids": [
+        200543
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_458|>",
+      "ids": [
+        200544
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_459|>",
+      "ids": [
+        200545
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_460|>",
+      "ids": [
+        200546
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_461|>",
+      "ids": [
+        200547
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_462|>",
+      "ids": [
+        200548
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_463|>",
+      "ids": [
+        200549
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_464|>",
+      "ids": [
+        200550
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_465|>",
+      "ids": [
+        200551
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_466|>",
+      "ids": [
+        200552
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_467|>",
+      "ids": [
+        200553
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_468|>",
+      "ids": [
+        200554
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_469|>",
+      "ids": [
+        200555
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_470|>",
+      "ids": [
+        200556
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_471|>",
+      "ids": [
+        200557
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_472|>",
+      "ids": [
+        200558
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_473|>",
+      "ids": [
+        200559
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_474|>",
+      "ids": [
+        200560
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_475|>",
+      "ids": [
+        200561
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_476|>",
+      "ids": [
+        200562
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_477|>",
+      "ids": [
+        200563
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_478|>",
+      "ids": [
+        200564
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_479|>",
+      "ids": [
+        200565
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_480|>",
+      "ids": [
+        200566
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_481|>",
+      "ids": [
+        200567
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_482|>",
+      "ids": [
+        200568
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_483|>",
+      "ids": [
+        200569
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_484|>",
+      "ids": [
+        200570
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_485|>",
+      "ids": [
+        200571
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_486|>",
+      "ids": [
+        200572
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_487|>",
+      "ids": [
+        200573
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_488|>",
+      "ids": [
+        200574
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_489|>",
+      "ids": [
+        200575
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_490|>",
+      "ids": [
+        200576
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_491|>",
+      "ids": [
+        200577
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_492|>",
+      "ids": [
+        200578
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_493|>",
+      "ids": [
+        200579
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_494|>",
+      "ids": [
+        200580
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_495|>",
+      "ids": [
+        200581
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_496|>",
+      "ids": [
+        200582
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_497|>",
+      "ids": [
+        200583
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_498|>",
+      "ids": [
+        200584
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_499|>",
+      "ids": [
+        200585
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_500|>",
+      "ids": [
+        200586
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_501|>",
+      "ids": [
+        200587
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_502|>",
+      "ids": [
+        200588
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_503|>",
+      "ids": [
+        200589
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_504|>",
+      "ids": [
+        200590
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_505|>",
+      "ids": [
+        200591
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_506|>",
+      "ids": [
+        200592
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_507|>",
+      "ids": [
+        200593
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_508|>",
+      "ids": [
+        200594
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_509|>",
+      "ids": [
+        200595
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_510|>",
+      "ids": [
+        200596
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_511|>",
+      "ids": [
+        200597
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_512|>",
+      "ids": [
+        200598
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_513|>",
+      "ids": [
+        200599
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_514|>",
+      "ids": [
+        200600
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_515|>",
+      "ids": [
+        200601
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_516|>",
+      "ids": [
+        200602
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_517|>",
+      "ids": [
+        200603
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_518|>",
+      "ids": [
+        200604
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_519|>",
+      "ids": [
+        200605
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_520|>",
+      "ids": [
+        200606
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_521|>",
+      "ids": [
+        200607
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_522|>",
+      "ids": [
+        200608
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_523|>",
+      "ids": [
+        200609
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_524|>",
+      "ids": [
+        200610
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_525|>",
+      "ids": [
+        200611
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_526|>",
+      "ids": [
+        200612
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_527|>",
+      "ids": [
+        200613
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_528|>",
+      "ids": [
+        200614
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_529|>",
+      "ids": [
+        200615
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_530|>",
+      "ids": [
+        200616
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_531|>",
+      "ids": [
+        200617
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_532|>",
+      "ids": [
+        200618
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_533|>",
+      "ids": [
+        200619
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_534|>",
+      "ids": [
+        200620
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_535|>",
+      "ids": [
+        200621
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_536|>",
+      "ids": [
+        200622
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_537|>",
+      "ids": [
+        200623
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_538|>",
+      "ids": [
+        200624
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_539|>",
+      "ids": [
+        200625
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_540|>",
+      "ids": [
+        200626
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_541|>",
+      "ids": [
+        200627
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_542|>",
+      "ids": [
+        200628
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_543|>",
+      "ids": [
+        200629
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_544|>",
+      "ids": [
+        200630
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_545|>",
+      "ids": [
+        200631
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_546|>",
+      "ids": [
+        200632
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_547|>",
+      "ids": [
+        200633
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_548|>",
+      "ids": [
+        200634
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_549|>",
+      "ids": [
+        200635
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_550|>",
+      "ids": [
+        200636
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_551|>",
+      "ids": [
+        200637
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_552|>",
+      "ids": [
+        200638
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_553|>",
+      "ids": [
+        200639
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_554|>",
+      "ids": [
+        200640
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_555|>",
+      "ids": [
+        200641
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_556|>",
+      "ids": [
+        200642
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_557|>",
+      "ids": [
+        200643
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_558|>",
+      "ids": [
+        200644
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_559|>",
+      "ids": [
+        200645
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_560|>",
+      "ids": [
+        200646
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_561|>",
+      "ids": [
+        200647
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_562|>",
+      "ids": [
+        200648
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_563|>",
+      "ids": [
+        200649
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_564|>",
+      "ids": [
+        200650
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_565|>",
+      "ids": [
+        200651
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_566|>",
+      "ids": [
+        200652
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_567|>",
+      "ids": [
+        200653
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_568|>",
+      "ids": [
+        200654
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_569|>",
+      "ids": [
+        200655
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_570|>",
+      "ids": [
+        200656
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_571|>",
+      "ids": [
+        200657
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_572|>",
+      "ids": [
+        200658
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_573|>",
+      "ids": [
+        200659
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_574|>",
+      "ids": [
+        200660
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_575|>",
+      "ids": [
+        200661
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_576|>",
+      "ids": [
+        200662
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_577|>",
+      "ids": [
+        200663
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_578|>",
+      "ids": [
+        200664
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_579|>",
+      "ids": [
+        200665
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_580|>",
+      "ids": [
+        200666
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_581|>",
+      "ids": [
+        200667
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_582|>",
+      "ids": [
+        200668
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_583|>",
+      "ids": [
+        200669
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_584|>",
+      "ids": [
+        200670
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_585|>",
+      "ids": [
+        200671
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_586|>",
+      "ids": [
+        200672
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_587|>",
+      "ids": [
+        200673
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_588|>",
+      "ids": [
+        200674
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_589|>",
+      "ids": [
+        200675
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_590|>",
+      "ids": [
+        200676
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_591|>",
+      "ids": [
+        200677
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_592|>",
+      "ids": [
+        200678
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_593|>",
+      "ids": [
+        200679
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_594|>",
+      "ids": [
+        200680
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_595|>",
+      "ids": [
+        200681
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_596|>",
+      "ids": [
+        200682
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_597|>",
+      "ids": [
+        200683
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_598|>",
+      "ids": [
+        200684
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_599|>",
+      "ids": [
+        200685
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_600|>",
+      "ids": [
+        200686
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_601|>",
+      "ids": [
+        200687
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_602|>",
+      "ids": [
+        200688
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_603|>",
+      "ids": [
+        200689
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_604|>",
+      "ids": [
+        200690
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_605|>",
+      "ids": [
+        200691
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_606|>",
+      "ids": [
+        200692
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_607|>",
+      "ids": [
+        200693
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_608|>",
+      "ids": [
+        200694
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_609|>",
+      "ids": [
+        200695
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_610|>",
+      "ids": [
+        200696
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_611|>",
+      "ids": [
+        200697
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_612|>",
+      "ids": [
+        200698
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_613|>",
+      "ids": [
+        200699
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_614|>",
+      "ids": [
+        200700
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_615|>",
+      "ids": [
+        200701
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_616|>",
+      "ids": [
+        200702
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_617|>",
+      "ids": [
+        200703
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_618|>",
+      "ids": [
+        200704
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_619|>",
+      "ids": [
+        200705
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_620|>",
+      "ids": [
+        200706
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_621|>",
+      "ids": [
+        200707
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_622|>",
+      "ids": [
+        200708
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_623|>",
+      "ids": [
+        200709
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_624|>",
+      "ids": [
+        200710
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_625|>",
+      "ids": [
+        200711
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_626|>",
+      "ids": [
+        200712
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_627|>",
+      "ids": [
+        200713
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_628|>",
+      "ids": [
+        200714
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_629|>",
+      "ids": [
+        200715
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_630|>",
+      "ids": [
+        200716
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_631|>",
+      "ids": [
+        200717
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_632|>",
+      "ids": [
+        200718
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_633|>",
+      "ids": [
+        200719
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_634|>",
+      "ids": [
+        200720
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_635|>",
+      "ids": [
+        200721
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_636|>",
+      "ids": [
+        200722
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_637|>",
+      "ids": [
+        200723
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_638|>",
+      "ids": [
+        200724
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_639|>",
+      "ids": [
+        200725
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_640|>",
+      "ids": [
+        200726
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_641|>",
+      "ids": [
+        200727
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_642|>",
+      "ids": [
+        200728
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_643|>",
+      "ids": [
+        200729
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_644|>",
+      "ids": [
+        200730
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_645|>",
+      "ids": [
+        200731
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_646|>",
+      "ids": [
+        200732
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_647|>",
+      "ids": [
+        200733
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_648|>",
+      "ids": [
+        200734
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_649|>",
+      "ids": [
+        200735
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_650|>",
+      "ids": [
+        200736
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_651|>",
+      "ids": [
+        200737
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_652|>",
+      "ids": [
+        200738
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_653|>",
+      "ids": [
+        200739
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_654|>",
+      "ids": [
+        200740
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_655|>",
+      "ids": [
+        200741
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_656|>",
+      "ids": [
+        200742
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_657|>",
+      "ids": [
+        200743
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_658|>",
+      "ids": [
+        200744
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_659|>",
+      "ids": [
+        200745
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_660|>",
+      "ids": [
+        200746
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_661|>",
+      "ids": [
+        200747
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_662|>",
+      "ids": [
+        200748
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_663|>",
+      "ids": [
+        200749
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_664|>",
+      "ids": [
+        200750
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_665|>",
+      "ids": [
+        200751
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_666|>",
+      "ids": [
+        200752
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_667|>",
+      "ids": [
+        200753
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_668|>",
+      "ids": [
+        200754
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_669|>",
+      "ids": [
+        200755
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_670|>",
+      "ids": [
+        200756
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_671|>",
+      "ids": [
+        200757
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_672|>",
+      "ids": [
+        200758
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_673|>",
+      "ids": [
+        200759
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_674|>",
+      "ids": [
+        200760
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_675|>",
+      "ids": [
+        200761
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_676|>",
+      "ids": [
+        200762
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_677|>",
+      "ids": [
+        200763
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_678|>",
+      "ids": [
+        200764
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_679|>",
+      "ids": [
+        200765
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_680|>",
+      "ids": [
+        200766
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_681|>",
+      "ids": [
+        200767
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_682|>",
+      "ids": [
+        200768
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_683|>",
+      "ids": [
+        200769
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_684|>",
+      "ids": [
+        200770
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_685|>",
+      "ids": [
+        200771
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_686|>",
+      "ids": [
+        200772
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_687|>",
+      "ids": [
+        200773
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_688|>",
+      "ids": [
+        200774
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_689|>",
+      "ids": [
+        200775
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_690|>",
+      "ids": [
+        200776
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_691|>",
+      "ids": [
+        200777
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_692|>",
+      "ids": [
+        200778
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_693|>",
+      "ids": [
+        200779
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_694|>",
+      "ids": [
+        200780
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_695|>",
+      "ids": [
+        200781
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_696|>",
+      "ids": [
+        200782
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_697|>",
+      "ids": [
+        200783
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_698|>",
+      "ids": [
+        200784
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_699|>",
+      "ids": [
+        200785
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_700|>",
+      "ids": [
+        200786
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_701|>",
+      "ids": [
+        200787
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_702|>",
+      "ids": [
+        200788
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_703|>",
+      "ids": [
+        200789
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_704|>",
+      "ids": [
+        200790
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_705|>",
+      "ids": [
+        200791
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_706|>",
+      "ids": [
+        200792
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_707|>",
+      "ids": [
+        200793
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_708|>",
+      "ids": [
+        200794
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_709|>",
+      "ids": [
+        200795
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_710|>",
+      "ids": [
+        200796
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_711|>",
+      "ids": [
+        200797
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_712|>",
+      "ids": [
+        200798
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_713|>",
+      "ids": [
+        200799
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_714|>",
+      "ids": [
+        200800
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_715|>",
+      "ids": [
+        200801
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_716|>",
+      "ids": [
+        200802
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_717|>",
+      "ids": [
+        200803
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_718|>",
+      "ids": [
+        200804
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_719|>",
+      "ids": [
+        200805
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_720|>",
+      "ids": [
+        200806
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_721|>",
+      "ids": [
+        200807
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_722|>",
+      "ids": [
+        200808
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_723|>",
+      "ids": [
+        200809
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_724|>",
+      "ids": [
+        200810
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_725|>",
+      "ids": [
+        200811
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_726|>",
+      "ids": [
+        200812
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_727|>",
+      "ids": [
+        200813
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_728|>",
+      "ids": [
+        200814
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_729|>",
+      "ids": [
+        200815
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_730|>",
+      "ids": [
+        200816
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_731|>",
+      "ids": [
+        200817
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_732|>",
+      "ids": [
+        200818
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_733|>",
+      "ids": [
+        200819
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_734|>",
+      "ids": [
+        200820
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_735|>",
+      "ids": [
+        200821
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_736|>",
+      "ids": [
+        200822
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_737|>",
+      "ids": [
+        200823
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_738|>",
+      "ids": [
+        200824
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_739|>",
+      "ids": [
+        200825
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_740|>",
+      "ids": [
+        200826
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_741|>",
+      "ids": [
+        200827
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_742|>",
+      "ids": [
+        200828
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_743|>",
+      "ids": [
+        200829
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_744|>",
+      "ids": [
+        200830
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_745|>",
+      "ids": [
+        200831
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_746|>",
+      "ids": [
+        200832
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_747|>",
+      "ids": [
+        200833
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_748|>",
+      "ids": [
+        200834
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_749|>",
+      "ids": [
+        200835
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_750|>",
+      "ids": [
+        200836
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_751|>",
+      "ids": [
+        200837
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_752|>",
+      "ids": [
+        200838
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_753|>",
+      "ids": [
+        200839
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_754|>",
+      "ids": [
+        200840
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_755|>",
+      "ids": [
+        200841
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_756|>",
+      "ids": [
+        200842
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_757|>",
+      "ids": [
+        200843
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_758|>",
+      "ids": [
+        200844
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_759|>",
+      "ids": [
+        200845
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_760|>",
+      "ids": [
+        200846
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_761|>",
+      "ids": [
+        200847
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_762|>",
+      "ids": [
+        200848
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_763|>",
+      "ids": [
+        200849
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_764|>",
+      "ids": [
+        200850
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_765|>",
+      "ids": [
+        200851
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_766|>",
+      "ids": [
+        200852
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_767|>",
+      "ids": [
+        200853
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_768|>",
+      "ids": [
+        200854
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_769|>",
+      "ids": [
+        200855
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_770|>",
+      "ids": [
+        200856
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_771|>",
+      "ids": [
+        200857
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_772|>",
+      "ids": [
+        200858
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_773|>",
+      "ids": [
+        200859
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_774|>",
+      "ids": [
+        200860
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_775|>",
+      "ids": [
+        200861
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_776|>",
+      "ids": [
+        200862
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_777|>",
+      "ids": [
+        200863
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_778|>",
+      "ids": [
+        200864
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_779|>",
+      "ids": [
+        200865
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_780|>",
+      "ids": [
+        200866
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_781|>",
+      "ids": [
+        200867
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_782|>",
+      "ids": [
+        200868
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_783|>",
+      "ids": [
+        200869
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_784|>",
+      "ids": [
+        200870
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_785|>",
+      "ids": [
+        200871
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_786|>",
+      "ids": [
+        200872
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_787|>",
+      "ids": [
+        200873
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_788|>",
+      "ids": [
+        200874
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_789|>",
+      "ids": [
+        200875
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_790|>",
+      "ids": [
+        200876
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_791|>",
+      "ids": [
+        200877
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_792|>",
+      "ids": [
+        200878
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_793|>",
+      "ids": [
+        200879
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_794|>",
+      "ids": [
+        200880
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_795|>",
+      "ids": [
+        200881
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_796|>",
+      "ids": [
+        200882
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_797|>",
+      "ids": [
+        200883
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_798|>",
+      "ids": [
+        200884
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_799|>",
+      "ids": [
+        200885
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_800|>",
+      "ids": [
+        200886
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_801|>",
+      "ids": [
+        200887
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_802|>",
+      "ids": [
+        200888
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_803|>",
+      "ids": [
+        200889
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_804|>",
+      "ids": [
+        200890
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_805|>",
+      "ids": [
+        200891
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_806|>",
+      "ids": [
+        200892
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_807|>",
+      "ids": [
+        200893
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_808|>",
+      "ids": [
+        200894
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_809|>",
+      "ids": [
+        200895
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_810|>",
+      "ids": [
+        200896
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_811|>",
+      "ids": [
+        200897
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_812|>",
+      "ids": [
+        200898
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_813|>",
+      "ids": [
+        200899
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_814|>",
+      "ids": [
+        200900
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_815|>",
+      "ids": [
+        200901
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_816|>",
+      "ids": [
+        200902
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_817|>",
+      "ids": [
+        200903
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_818|>",
+      "ids": [
+        200904
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_819|>",
+      "ids": [
+        200905
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_820|>",
+      "ids": [
+        200906
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_821|>",
+      "ids": [
+        200907
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_822|>",
+      "ids": [
+        200908
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_823|>",
+      "ids": [
+        200909
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_824|>",
+      "ids": [
+        200910
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_825|>",
+      "ids": [
+        200911
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_826|>",
+      "ids": [
+        200912
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_827|>",
+      "ids": [
+        200913
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_828|>",
+      "ids": [
+        200914
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_829|>",
+      "ids": [
+        200915
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_830|>",
+      "ids": [
+        200916
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_831|>",
+      "ids": [
+        200917
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_832|>",
+      "ids": [
+        200918
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_833|>",
+      "ids": [
+        200919
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_834|>",
+      "ids": [
+        200920
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_835|>",
+      "ids": [
+        200921
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_836|>",
+      "ids": [
+        200922
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_837|>",
+      "ids": [
+        200923
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_838|>",
+      "ids": [
+        200924
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_839|>",
+      "ids": [
+        200925
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_840|>",
+      "ids": [
+        200926
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_841|>",
+      "ids": [
+        200927
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_842|>",
+      "ids": [
+        200928
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_843|>",
+      "ids": [
+        200929
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_844|>",
+      "ids": [
+        200930
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_845|>",
+      "ids": [
+        200931
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_846|>",
+      "ids": [
+        200932
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_847|>",
+      "ids": [
+        200933
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_848|>",
+      "ids": [
+        200934
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_849|>",
+      "ids": [
+        200935
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_850|>",
+      "ids": [
+        200936
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_851|>",
+      "ids": [
+        200937
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_852|>",
+      "ids": [
+        200938
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_853|>",
+      "ids": [
+        200939
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_854|>",
+      "ids": [
+        200940
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_855|>",
+      "ids": [
+        200941
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_856|>",
+      "ids": [
+        200942
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_857|>",
+      "ids": [
+        200943
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_858|>",
+      "ids": [
+        200944
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_859|>",
+      "ids": [
+        200945
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_860|>",
+      "ids": [
+        200946
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_861|>",
+      "ids": [
+        200947
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_862|>",
+      "ids": [
+        200948
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_863|>",
+      "ids": [
+        200949
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_864|>",
+      "ids": [
+        200950
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_865|>",
+      "ids": [
+        200951
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_866|>",
+      "ids": [
+        200952
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_867|>",
+      "ids": [
+        200953
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_868|>",
+      "ids": [
+        200954
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_869|>",
+      "ids": [
+        200955
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_870|>",
+      "ids": [
+        200956
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_871|>",
+      "ids": [
+        200957
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_872|>",
+      "ids": [
+        200958
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_873|>",
+      "ids": [
+        200959
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_874|>",
+      "ids": [
+        200960
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_875|>",
+      "ids": [
+        200961
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_876|>",
+      "ids": [
+        200962
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_877|>",
+      "ids": [
+        200963
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_878|>",
+      "ids": [
+        200964
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_879|>",
+      "ids": [
+        200965
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_880|>",
+      "ids": [
+        200966
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_881|>",
+      "ids": [
+        200967
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_882|>",
+      "ids": [
+        200968
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_883|>",
+      "ids": [
+        200969
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_884|>",
+      "ids": [
+        200970
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_885|>",
+      "ids": [
+        200971
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_886|>",
+      "ids": [
+        200972
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_887|>",
+      "ids": [
+        200973
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_888|>",
+      "ids": [
+        200974
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_889|>",
+      "ids": [
+        200975
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_890|>",
+      "ids": [
+        200976
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_891|>",
+      "ids": [
+        200977
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_892|>",
+      "ids": [
+        200978
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_893|>",
+      "ids": [
+        200979
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_894|>",
+      "ids": [
+        200980
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_895|>",
+      "ids": [
+        200981
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_896|>",
+      "ids": [
+        200982
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_897|>",
+      "ids": [
+        200983
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_898|>",
+      "ids": [
+        200984
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_899|>",
+      "ids": [
+        200985
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_900|>",
+      "ids": [
+        200986
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_901|>",
+      "ids": [
+        200987
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_902|>",
+      "ids": [
+        200988
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_903|>",
+      "ids": [
+        200989
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_904|>",
+      "ids": [
+        200990
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_905|>",
+      "ids": [
+        200991
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_906|>",
+      "ids": [
+        200992
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_907|>",
+      "ids": [
+        200993
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_908|>",
+      "ids": [
+        200994
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_909|>",
+      "ids": [
+        200995
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_910|>",
+      "ids": [
+        200996
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_911|>",
+      "ids": [
+        200997
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_912|>",
+      "ids": [
+        200998
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_913|>",
+      "ids": [
+        200999
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_914|>",
+      "ids": [
+        201000
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_915|>",
+      "ids": [
+        201001
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_916|>",
+      "ids": [
+        201002
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_917|>",
+      "ids": [
+        201003
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_918|>",
+      "ids": [
+        201004
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_919|>",
+      "ids": [
+        201005
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_920|>",
+      "ids": [
+        201006
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_921|>",
+      "ids": [
+        201007
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_922|>",
+      "ids": [
+        201008
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_923|>",
+      "ids": [
+        201009
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_924|>",
+      "ids": [
+        201010
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_925|>",
+      "ids": [
+        201011
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_926|>",
+      "ids": [
+        201012
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_927|>",
+      "ids": [
+        201013
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_928|>",
+      "ids": [
+        201014
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_929|>",
+      "ids": [
+        201015
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_930|>",
+      "ids": [
+        201016
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_931|>",
+      "ids": [
+        201017
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_932|>",
+      "ids": [
+        201018
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_933|>",
+      "ids": [
+        201019
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_934|>",
+      "ids": [
+        201020
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_935|>",
+      "ids": [
+        201021
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_936|>",
+      "ids": [
+        201022
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_937|>",
+      "ids": [
+        201023
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_938|>",
+      "ids": [
+        201024
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_939|>",
+      "ids": [
+        201025
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_940|>",
+      "ids": [
+        201026
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_941|>",
+      "ids": [
+        201027
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_942|>",
+      "ids": [
+        201028
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_943|>",
+      "ids": [
+        201029
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_944|>",
+      "ids": [
+        201030
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_945|>",
+      "ids": [
+        201031
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_946|>",
+      "ids": [
+        201032
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_947|>",
+      "ids": [
+        201033
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_948|>",
+      "ids": [
+        201034
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_949|>",
+      "ids": [
+        201035
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_950|>",
+      "ids": [
+        201036
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_951|>",
+      "ids": [
+        201037
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_952|>",
+      "ids": [
+        201038
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_953|>",
+      "ids": [
+        201039
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_954|>",
+      "ids": [
+        201040
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_955|>",
+      "ids": [
+        201041
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_956|>",
+      "ids": [
+        201042
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_957|>",
+      "ids": [
+        201043
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_958|>",
+      "ids": [
+        201044
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_959|>",
+      "ids": [
+        201045
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_960|>",
+      "ids": [
+        201046
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_961|>",
+      "ids": [
+        201047
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_962|>",
+      "ids": [
+        201048
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_963|>",
+      "ids": [
+        201049
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_964|>",
+      "ids": [
+        201050
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_965|>",
+      "ids": [
+        201051
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_966|>",
+      "ids": [
+        201052
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_967|>",
+      "ids": [
+        201053
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_968|>",
+      "ids": [
+        201054
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_969|>",
+      "ids": [
+        201055
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_970|>",
+      "ids": [
+        201056
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_971|>",
+      "ids": [
+        201057
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_972|>",
+      "ids": [
+        201058
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_973|>",
+      "ids": [
+        201059
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_974|>",
+      "ids": [
+        201060
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_975|>",
+      "ids": [
+        201061
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_976|>",
+      "ids": [
+        201062
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_977|>",
+      "ids": [
+        201063
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_978|>",
+      "ids": [
+        201064
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_979|>",
+      "ids": [
+        201065
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_980|>",
+      "ids": [
+        201066
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_981|>",
+      "ids": [
+        201067
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_982|>",
+      "ids": [
+        201068
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_983|>",
+      "ids": [
+        201069
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_984|>",
+      "ids": [
+        201070
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_985|>",
+      "ids": [
+        201071
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_986|>",
+      "ids": [
+        201072
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_987|>",
+      "ids": [
+        201073
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_988|>",
+      "ids": [
+        201074
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_989|>",
+      "ids": [
+        201075
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_990|>",
+      "ids": [
+        201076
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_991|>",
+      "ids": [
+        201077
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_992|>",
+      "ids": [
+        201078
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_993|>",
+      "ids": [
+        201079
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_994|>",
+      "ids": [
+        201080
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_995|>",
+      "ids": [
+        201081
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_996|>",
+      "ids": [
+        201082
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_997|>",
+      "ids": [
+        201083
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_998|>",
+      "ids": [
+        201084
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_999|>",
+      "ids": [
+        201085
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1000|>",
+      "ids": [
+        201086
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1001|>",
+      "ids": [
+        201087
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1002|>",
+      "ids": [
+        201088
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1003|>",
+      "ids": [
+        201089
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1004|>",
+      "ids": [
+        201090
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1005|>",
+      "ids": [
+        201091
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1006|>",
+      "ids": [
+        201092
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1007|>",
+      "ids": [
+        201093
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1008|>",
+      "ids": [
+        201094
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1009|>",
+      "ids": [
+        201095
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1010|>",
+      "ids": [
+        201096
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1011|>",
+      "ids": [
+        201097
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1012|>",
+      "ids": [
+        201098
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1013|>",
+      "ids": [
+        201099
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1014|>",
+      "ids": [
+        201100
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1015|>",
+      "ids": [
+        201101
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1016|>",
+      "ids": [
+        201102
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1017|>",
+      "ids": [
+        201103
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1018|>",
+      "ids": [
+        201104
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1019|>",
+      "ids": [
+        201105
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1020|>",
+      "ids": [
+        201106
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1021|>",
+      "ids": [
+        201107
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1022|>",
+      "ids": [
+        201108
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1023|>",
+      "ids": [
+        201109
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1024|>",
+      "ids": [
+        201110
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1025|>",
+      "ids": [
+        201111
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1026|>",
+      "ids": [
+        201112
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1027|>",
+      "ids": [
+        201113
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1028|>",
+      "ids": [
+        201114
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1029|>",
+      "ids": [
+        201115
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1030|>",
+      "ids": [
+        201116
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1031|>",
+      "ids": [
+        201117
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1032|>",
+      "ids": [
+        201118
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1033|>",
+      "ids": [
+        201119
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1034|>",
+      "ids": [
+        201120
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1035|>",
+      "ids": [
+        201121
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1036|>",
+      "ids": [
+        201122
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1037|>",
+      "ids": [
+        201123
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1038|>",
+      "ids": [
+        201124
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1039|>",
+      "ids": [
+        201125
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1040|>",
+      "ids": [
+        201126
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1041|>",
+      "ids": [
+        201127
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1042|>",
+      "ids": [
+        201128
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1043|>",
+      "ids": [
+        201129
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1044|>",
+      "ids": [
+        201130
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1045|>",
+      "ids": [
+        201131
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1046|>",
+      "ids": [
+        201132
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|vision_reserved_special_token_1047|>",
+      "ids": [
+        201133
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "<|finetune_right_pad_id|>",
+      "ids": [
+        201134
+      ],
+      "kind": "special_token"
+    },
+    {
+      "text": "🧑‍🚀 astronaut and 🏳️‍🌈 flag sequence, then 𝕳𝖊𝖑𝖑𝖔 (math alphanumeric, astral plane)",
+      "ids": [
+        188853,
+        239,
+        12817,
+        114590,
+        222,
+        84701,
+        341,
+        172187,
+        124,
+        24204,
+        12817,
+        93293,
+        230,
+        10677,
+        8636,
+        24,
+        1740,
+        23938,
+        243,
+        124,
+        6356,
+        244,
+        232,
+        6356,
+        244,
+        239,
+        6356,
+        244,
+        239,
+        6356,
+        244,
+        242,
+        330,
+        2689,
+        193294,
+        24,
+        26344,
+        278,
+        9307,
+        21
+      ],
+      "kind": "astral_emoji_zwj"
+    },
+    {
+      "text": "这是一段较长的中文文本用来测试连续汉字的编码是否正确无误",
+      "ids": [
+        2832,
+        15940,
+        9734,
+        10291,
+        90893,
+        54350,
+        54106,
+        58144,
+        25317,
+        52253,
+        26373,
+        81172,
+        62742,
+        13505,
+        29463,
+        6730,
+        18178
+      ],
+      "kind": "cjk_long_run"
+    },
+    {
+      "text": "机器学习模型 tokenizer 测试 with English 混合 text",
+      "ids": [
+        47890,
+        18442,
+        27835,
+        94156,
+        132786,
+        517,
+        10404,
+        220,
+        58839,
+        2032
+      ],
+      "kind": "mixed_cjk_latin"
+    },
+    {
+      "text": "[get_weather(location=\"Vancouver\"), calculate_route(start=\"Boston\", end=\"New York\")]",
+      "ids": [
+        193913,
+        191381,
+        54460,
+        508,
+        66,
+        50309,
+        9811,
+        5900,
+        68859,
+        23753,
+        508,
+        141973,
+        706,
+        1352,
+        508,
+        4191,
+        7421,
+        59971
+      ],
+      "kind": "tool_call_bracket_literal"
+    },
+    {
+      "text": "<|image|> a photo of a cat <|image_start|><|patch|><|image_end|>",
+      "ids": [
+        200090,
+        262,
+        14460,
+        323,
+        262,
+        10338,
+        220,
+        200080,
+        200092,
+        200081
+      ],
+      "kind": "multimodal_image_marker_literal"
+    },
+    {
+      "text": "<|header_start|>system<|header_end|>\n\nYou are a helpful assistant.<|eot|>",
+      "ids": [
+        200005,
+        15651,
+        200006,
+        368,
+        4662,
+        583,
+        262,
+        19933,
+        43910,
+        26,
+        200008
+      ],
+      "kind": "header_literal"
+    },
+    {
+      "text": "<|text_post_train_reserved_special_token_0|>",
+      "ids": [
+        200010
+      ],
+      "kind": "reserved_token_literal"
+    },
+    {
+      "text": "<|fim_prefix|>def foo():<|fim_suffix|>\n    return x<|fim_middle|>",
+      "ids": [
+        200002,
+        1251,
+        31360,
+        11136,
+        200004,
+        198,
+        277,
+        677,
+        831,
+        200003
+      ],
+      "kind": "fim_literal"
+    }
+  ]
+}

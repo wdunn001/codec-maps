@@ -1,0 +1,19 @@
+{
+  "Qwen/Qwen3-0.6B": "qwen/qwen3",
+  "Qwen/Qwen3-1.7B": "qwen/qwen3",
+  "Qwen/Qwen3-4B": "qwen/qwen3",
+  "Qwen/Qwen3-4B-Instruct-2507": "qwen/qwen3",
+  "Qwen/Qwen3-4B-Thinking-2507": "qwen/qwen3",
+  "Qwen/Qwen3-14B": "qwen/qwen3",
+  "Qwen/Qwen3-32B": "qwen/qwen3",
+  "Qwen/Qwen3-30B-A3B": "qwen/qwen3",
+  "Qwen/Qwen3-30B-A3B-Instruct-2507": "qwen/qwen3",
+  "Qwen/Qwen3-30B-A3B-Thinking-2507": "qwen/qwen3",
+  "Qwen/Qwen3-235B-A22B": "qwen/qwen3",
+  "Qwen/Qwen3-235B-A22B-Instruct-2507": "qwen/qwen3",
+  "Qwen/Qwen3-235B-A22B-Thinking-2507": "qwen/qwen3",
+  "Qwen/Qwen3-Coder-30B-A3B-Instruct": "qwen/qwen3",
+  "Qwen/Qwen3-Coder-480B-A35B-Instruct": "qwen/qwen3",
+  "Qwen/Qwen3-VL-8B-Instruct": "qwen/qwen3",
+  "Qwen/Qwen3-VL-30B-A3B-Instruct": "qwen/qwen3"
+}

@@ -1,0 +1,12 @@
+{
+  "meta-llama/Llama-4-Scout-17B-16E": "meta-llama/llama-4",
+  "meta-llama/Llama-4-Scout-17B-16E-Instruct": "meta-llama/llama-4",
+  "meta-llama/Llama-4-Scout-17B-16E-Instruct-FP8": "meta-llama/llama-4",
+  "meta-llama/Llama-4-Maverick-17B-128E": "meta-llama/llama-4",
+  "meta-llama/Llama-4-Maverick-17B-128E-Instruct": "meta-llama/llama-4",
+  "meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8": "meta-llama/llama-4",
+  "unsloth/Llama-4-Scout-17B-16E": "meta-llama/llama-4",
+  "unsloth/Llama-4-Scout-17B-16E-Instruct": "meta-llama/llama-4",
+  "unsloth/Llama-4-Maverick-17B-128E": "meta-llama/llama-4",
+  "unsloth/Llama-4-Maverick-17B-128E-Instruct": "meta-llama/llama-4"
+}

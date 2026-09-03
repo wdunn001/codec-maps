@@ -129816,39 +129816,53 @@
     "ler weile",
     "Ġvict oria"
   ],
-  "pre_tokenizer_pattern": "'s|'t|'re|'ve|'m|'ll|'d| ?\\p{L}+| ?\\p{N}{1,3}| ?[^\\s\\p{L}\\p{N}]+|\\s+(?!\\S)|\\s+",
   "pre_tokenizer_program": {
-    "version": 1,
-    "ops": [
+    "version": 2,
+    "stages": [
       {
-        "op": "literals",
-        "patterns": [
-          "'s",
-          "'t",
-          "'re",
-          "'ve",
-          "'m",
-          "'ll",
-          "'d"
+        "stage": "punctuation_contiguous"
+      },
+      {
+        "stage": "alternation",
+        "ops": [
+          {
+            "op": "literals",
+            "patterns": [
+              "'s",
+              "'t",
+              "'re",
+              "'ve",
+              "'m",
+              "'ll",
+              "'d"
+            ]
+          },
+          {
+            "op": "letters",
+            "lead_space": true
+          },
+          {
+            "op": "numbers",
+            "lead_space": true
+          },
+          {
+            "op": "punct_run",
+            "lead_space": true
+          },
+          {
+            "op": "trailing_ws"
+          },
+          {
+            "op": "ws_run"
+          }
         ]
       },
       {
-        "op": "letters",
-        "lead_space": true
+        "stage": "digits_isolate",
+        "mode": "grouped"
       },
       {
-        "op": "numbers",
-        "max_run": 3
-      },
-      {
-        "op": "punct_run",
-        "lead_space": true
-      },
-      {
-        "op": "trailing_ws"
-      },
-      {
-        "op": "ws_run"
+        "stage": "digit_triples_isolate"
       }
     ]
   },

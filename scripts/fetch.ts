@@ -45,6 +45,15 @@ const MODELS: Array<{
   },
 
   // ── Qwen 2.5 family — BPE, 151,936 tokens ───────────────────────────────
+  // NOTE: despite the mapId, this is a Qwen 2.5 tokenizer, not a real
+  // Qwen 2 one. It carries 19 vision/object-ref tokens plain Qwen 2 never
+  // had. Do NOT add plain-Qwen-2 model ids (Qwen2-7B, Qwen2-7B-Instruct,
+  // Qwen2-72B-Instruct, ...) to this entry's aliases — they diverge from
+  // this map (scripts/check-aliases.mjs --all, 2026-09-01) and belong
+  // under the qwen/qwen2-original entry below instead. QwQ-32B is also
+  // NOT an alias here: its tokenizer.json adds four specials
+  // (<think>, </think>, <tool_response>, </tool_response>) this map
+  // lacks; it is byte-identical to qwen/qwen3 instead.
   {
     hfId: 'Qwen/Qwen2.5-7B-Instruct',
     mapId: 'qwen/qwen2',
@@ -64,22 +73,32 @@ const MODELS: Array<{
       'Qwen/Qwen2.5-72B-Instruct',
       'Qwen/Qwen2.5-Coder-7B-Instruct',
       'Qwen/Qwen2.5-Coder-32B-Instruct',
-      'Qwen/QwQ-32B',
+    ],
+  },
+
+  // ── Qwen 2 (real) — BPE, 151,646 tokens, no vision specials ─────────────
+  {
+    hfId: 'Qwen/Qwen2-7B-Instruct',
+    mapId: 'qwen/qwen2-original',
+    aliases: [
       'Qwen/Qwen2-7B',
-      'Qwen/Qwen2-7B-Instruct',
       'Qwen/Qwen2-72B-Instruct',
     ],
   },
 
-  // ── Mistral v0.3 — SentencePiece BPE, 32,768 tokens ────────────────────
+  // ── Mistral v0.3 / v3 function-calling tokenizer — 32,768 tokens ────────
+  // NOTE: Mistral-7B-v0.1 / Instruct-v0.1 / Instruct-v0.2 do NOT belong
+  // here. They predate the v3 function-calling vocab ([TOOL_CALLS],
+  // [AVAILABLE_TOOLS], ...) and diverge from this map on those 768 tokens
+  // (scripts/check-aliases.mjs --all, 2026-09-01). Mixtral-8x22B-Instruct
+  // DOES belong here: it shipped with this same v3 tokenizer, byte-
+  // identical, despite being a Mixtral release.
   {
     hfId: 'mistralai/Mistral-7B-v0.3',
     mapId: 'mistralai/mistral-v3',
     aliases: [
       'mistralai/Mistral-7B-Instruct-v0.3',
-      'mistralai/Mistral-7B-v0.1',
-      'mistralai/Mistral-7B-Instruct-v0.1',
-      'mistralai/Mistral-7B-Instruct-v0.2',
+      'mistralai/Mixtral-8x22B-Instruct-v0.1',
     ],
   },
 
@@ -92,14 +111,19 @@ const MODELS: Array<{
     ],
   },
 
-  // ── Mixtral — same tokenizer as Mistral v0.1 ────────────────────────────
+  // ── Mixtral / plain Mistral v0.1 — 32,000 tokens, no control tokens ─────
+  // Mistral-7B-v0.1 / Instruct-v0.1 / Instruct-v0.2 alias here (not to
+  // mistral-v3 above): verified byte-identical to Mixtral-8x7B-v0.1's
+  // vocab, merges, and specials (2026-09-01).
   {
     hfId: 'mistralai/Mixtral-8x7B-v0.1',
     mapId: 'mistralai/mixtral',
     aliases: [
       'mistralai/Mixtral-8x7B-Instruct-v0.1',
       'mistralai/Mixtral-8x22B-v0.1',
-      'mistralai/Mixtral-8x22B-Instruct-v0.1',
+      'mistralai/Mistral-7B-v0.1',
+      'mistralai/Mistral-7B-Instruct-v0.1',
+      'mistralai/Mistral-7B-Instruct-v0.2',
     ],
   },
 
@@ -128,34 +152,52 @@ const MODELS: Array<{
   },
 
   // ── Phi-3.5 — tiktoken BPE, 32,064 tokens ───────────────────────────────
+  // NOTE: 'microsoft/Phi-3-small-8k-instruct' was removed from aliases.json
+  // on 2026-09-01 — its HF repo now 404s and no verifiable ungated mirror
+  // was found. Do not re-add it without a working source. Also: this map's
+  // special_tokens gained '</s>' by hand that day (HF marks the added_token
+  // special:false, so convert()'s promotion filter skips it); if this
+  // family is ever re-fetched through this script, re-check that '</s>'
+  // is still present in special_tokens afterward.
   {
     hfId: 'microsoft/Phi-3.5-mini-instruct',
     mapId: 'microsoft/phi-3',
     aliases: [
       'microsoft/Phi-3-mini-4k-instruct',
       'microsoft/Phi-3-mini-128k-instruct',
-      'microsoft/Phi-3-small-8k-instruct',
       'microsoft/Phi-3-medium-4k-instruct',
       'microsoft/Phi-3.5-MoE-instruct',
     ],
   },
 
   // ── Phi-4 — BPE, 100,352 tokens ─────────────────────────────────────────
+  // NOTE: phi-4-mini-instruct is NOT an alias here. It is a different
+  // model with an entirely different 200,029-token tokenizer and merge
+  // list (scripts/check-aliases.mjs --all, 2026-09-01); see the
+  // microsoft/phi-4-mini entry below.
   {
     hfId: 'microsoft/phi-4',
     mapId: 'microsoft/phi-4',
-    aliases: [
-      'microsoft/phi-4-mini-instruct',
-    ],
   },
 
-  // ── DeepSeek-V3 / R1 — BPE, 129,280 tokens ─────────────────────────────
+  // ── Phi-4-mini — BPE, 200,029 tokens (unrelated tokenizer to Phi-4) ─────
+  {
+    hfId: 'microsoft/phi-4-mini-instruct',
+    mapId: 'microsoft/phi-4-mini',
+  },
+
+  // ── DeepSeek-V3 — BPE, 128,815 tokens ───────────────────────────────────
+  // NOTE: DeepSeek-R1 / R1-Zero are NOT aliases here. Their tokenizer.json
+  // renames two of this map's reserved placeholder ids to <think> /
+  // </think>; they resolve to deepseek-ai/deepseek-r1 instead (see
+  // maps/deepseek-ai/ALIASES.r1.json). This map's special_tokens gained 12
+  // FIM/user/assistant/tool-call entries by hand on 2026-09-01 (same
+  // special:false gap as Phi-3's '</s>' above); re-check they survive any
+  // future re-fetch through this script.
   {
     hfId: 'deepseek-ai/DeepSeek-V3',
     mapId: 'deepseek-ai/deepseek-v3',
     aliases: [
-      'deepseek-ai/DeepSeek-R1',
-      'deepseek-ai/DeepSeek-R1-Zero',
       'deepseek-ai/DeepSeek-V3-Base',
     ],
   },
@@ -327,25 +369,31 @@ async function main() {
     }
   }
 
-  // Write/update aliases.json
+  // Write/update aliases.json, sorted for a stable, readable diff — the
+  // same convention scripts/merge-aliases.mjs uses.
   const aliasPath = path.join(MAPS_DIR, '..', 'aliases.json');
   let existing: Record<string, string> = {};
   try {
     existing = JSON.parse(await fs.readFile(aliasPath, 'utf-8'));
   } catch {}
   const merged = { ...existing, ...aliasMap };
-  await fs.writeFile(aliasPath, JSON.stringify(merged, null, 2) + '\n', 'utf-8');
-  console.log(`\n✓ aliases.json updated (${Object.keys(merged).length} aliases)`);
+  const sortedMerged = Object.fromEntries(
+    Object.entries(merged).sort(([a], [b]) => a.localeCompare(b)),
+  );
+  await fs.writeFile(aliasPath, JSON.stringify(sortedMerged, null, 2) + '\n', 'utf-8');
+  console.log(`\n✓ aliases.json updated (${Object.keys(sortedMerged).length} aliases)`);
 
-  // Write/update index.json with hashes (for clients to pin)
-  const indexPath = path.join(MAPS_DIR, '..', 'index.json');
-  let existingIndex: Record<string, string> = {};
-  try {
-    existingIndex = JSON.parse(await fs.readFile(indexPath, 'utf-8'));
-  } catch {}
-  const mergedIndex = { ...existingIndex, ...hashIndex };
-  await fs.writeFile(indexPath, JSON.stringify(mergedIndex, null, 2) + '\n', 'utf-8');
-  console.log(`✓ index.json updated (${Object.keys(mergedIndex).length} maps)`);
+  // index.json is NOT written here. It used to be, in the shape
+  // Record<mapId, hashString> — a shape no client or doc in this repo
+  // actually expects (see scripts/build-index.mjs's header comment for
+  // the incident that shape caused: a zero-byte index.json shipped on
+  // main). scripts/build-index.mjs is the single source of truth for
+  // index.json now, derived from the map files on disk. Run it after this
+  // script:
+  console.log(
+    `\n${Object.keys(hashIndex).length} map(s) written above. ` +
+      'Run `node scripts/build-index.mjs` to regenerate index.json.',
+  );
 
   console.log('\nDone.');
 }

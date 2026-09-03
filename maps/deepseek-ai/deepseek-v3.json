@@ -256564,39 +256564,45 @@
     "Ġbott oms",
     "å±ĭ æªĲ"
   ],
-  "pre_tokenizer_pattern": "'s|'t|'re|'ve|'m|'ll|'d| ?\\p{L}+| ?\\p{N}{1,3}| ?[^\\s\\p{L}\\p{N}]+|\\s+(?!\\S)|\\s+",
   "pre_tokenizer_program": {
-    "version": 1,
-    "ops": [
+    "version": 2,
+    "stages": [
       {
-        "op": "literals",
-        "patterns": [
-          "'s",
-          "'t",
-          "'re",
-          "'ve",
-          "'m",
-          "'ll",
-          "'d"
-        ]
-      },
-      {
-        "op": "letters",
-        "lead_space": true
-      },
-      {
-        "op": "numbers",
+        "stage": "digits_isolate",
+        "mode": "grouped",
         "max_run": 3
       },
       {
-        "op": "punct_run",
-        "lead_space": true
+        "stage": "cjk_isolate"
       },
       {
-        "op": "trailing_ws"
-      },
-      {
-        "op": "ws_run"
+        "stage": "alternation",
+        "ops": [
+          {
+            "op": "punct_ascii_letters"
+          },
+          {
+            "op": "letters",
+            "lead_other": true,
+            "lead_other_class": "l_p_s",
+            "body": "L_M"
+          },
+          {
+            "op": "punct_run",
+            "lead_space": true,
+            "trailing_newlines": true,
+            "charset": "p_s"
+          },
+          {
+            "op": "newline_block"
+          },
+          {
+            "op": "trailing_ws"
+          },
+          {
+            "op": "ws_run"
+          }
+        ]
       }
     ]
   },
@@ -257404,9 +257410,21 @@
     "<｜place▁holder▁no▁797｜>": 128797,
     "<｜place▁holder▁no▁798｜>": 128798,
     "<｜place▁holder▁no▁799｜>": 128799,
+    "<｜fim▁hole｜>": 128800,
+    "<｜fim▁begin｜>": 128801,
+    "<｜fim▁end｜>": 128802,
+    "<｜User｜>": 128803,
+    "<｜Assistant｜>": 128804,
     "<|EOT|>": 128805,
     "<｜tool▁calls▁begin｜>": 128806,
-    "<｜tool▁calls▁end｜>": 128807
+    "<｜tool▁calls▁end｜>": 128807,
+    "<｜tool▁call▁begin｜>": 128808,
+    "<｜tool▁call▁end｜>": 128809,
+    "<｜tool▁outputs▁begin｜>": 128810,
+    "<｜tool▁outputs▁end｜>": 128811,
+    "<｜tool▁output▁begin｜>": 128812,
+    "<｜tool▁output▁end｜>": 128813,
+    "<｜tool▁sep｜>": 128814
   },
   "tool_calling": {
     "convention": "deepseek_v3",

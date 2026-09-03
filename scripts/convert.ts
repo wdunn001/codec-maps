@@ -237,7 +237,39 @@ function detectEncoder(hf: HFTokenizerJson): 'byte_level' | 'metaspace' | undefi
   return undefined;
 }
 
+/** Stage kinds that carry real behaviour and cannot be dropped. */
+const LOAD_BEARING_STAGES = new Set(['Split', 'Digits', 'Punctuation']);
+
 function extractPreTokenizerPattern(hf: HFTokenizerJson): string | undefined {
+  // This converter is the OLDER of two in the ecosystem. The canonical one at
+  // Codec/packages/maps-cli/src/convert.ts walks every stage of a Sequence and
+  // emits a schema v2 program. This one only ever understood a single regex.
+  //
+  // Taking the first Split and discarding the rest is what broke four
+  // published maps. Measured on real code and markdown before the canonical
+  // converter was fixed: tiiuae/falcon scored 22 of 460 and
+  // deepseek-ai/deepseek-v3 scored 0 of 460. Falcon's source has exactly one
+  // Split and was still wrong, because the Punctuation stage ahead of it
+  // carried behaviour. huggingfacetb/smollm2's source has no Split at all.
+  //
+  // So refuse rather than approximate. A multi-stage source that reaches here
+  // stops the run and names the canonical converter, instead of writing a map
+  // that looks plausible and mis-encodes.
+  const pre = hf.pre_tokenizer as HFPretokenizer | undefined;
+  const stages = pre?.type === 'Sequence' ? (pre.pretokenizers ?? []) : pre ? [pre] : [];
+  const loadBearing = stages.filter((s) => LOAD_BEARING_STAGES.has(s?.type ?? ''));
+
+  if (loadBearing.length > 1) {
+    throw new Error(
+      'convert: this pre_tokenizer is a multi-stage Sequence ' +
+        `(${stages.map((s) => s?.type ?? '?').join(' then ')}) and this converter ` +
+        'can only express a single regex. Emitting one anyway is how ' +
+        'falcon, smollm2 and both deepseek maps were published wrong. ' +
+        'Use convertHFTokenizer from Codec/packages/maps-cli/src/convert.ts, ' +
+        'which lowers every stage and emits a schema v2 program.',
+    );
+  }
+
   const split = findInTree(hf.pre_tokenizer, 'Split') as HFPretokenizer | null;
   if (split?.pattern?.Regex) return split.pattern.Regex;
   return undefined;

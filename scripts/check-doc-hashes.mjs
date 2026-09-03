@@ -123,10 +123,25 @@ for (const repo of repos) {
     } catch {
       continue;
     }
-    if (!text.includes('codec-maps')) continue;
+    // Prose and code want different rules. A digest written in documentation
+    // is a pin, and a reader will copy it, so every one is checked. A digest
+    // in source is usually a test fixture, such as the sha256 of the empty
+    // string, so only files that name the registry are checked there.
+    //
+    // The old rule applied the narrow test everywhere and missed six live
+    // stale digests across the website docs, because those pages quote a hash
+    // without naming the repository it came from. A guard that reports OK
+    // while the defect still ships is worse than no guard.
+    const isProse = /\.(md|mdx)$/.test(rel);
+    if (!isProse && !text.includes('codec-maps')) continue;
+    if (isProse && !text.includes('codec-maps') && !/sha256[:-][0-9a-f]{12}/.test(text)) continue;
 
     for (const line of text.split('\n')) {
-      for (const hex of line.match(HEX64) ?? []) {
+      // A container image digest is written `image@sha256:<hex>` and names an
+      // image rather than a map. The `@` is what distinguishes it, and no map
+      // pin is ever written that way.
+      const withoutImageDigests = line.replace(/@sha256:[0-9a-f]{64}/g, '@sha256:IMAGE');
+      for (const hex of withoutImageDigests.match(HEX64) ?? []) {
         if (valid.has(hex)) continue;
         if (ALLOW.some(([prefix]) => hex.startsWith(prefix))) continue;
         findings.push({ file: `${repo}/${rel}`, hex, line: line.trim().slice(0, 100) });

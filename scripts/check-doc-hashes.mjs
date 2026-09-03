@@ -50,6 +50,19 @@ const ALLOW = [
 const TEXT_EXT = /\.(md|mdx|ts|tsx|py|json|rs|cs|java|c|h|cpp|hpp|ya?ml)$/;
 const HEX64 = /[0-9a-f]{64}/g;
 
+// Sidecar files that sit beside the maps and are not documents. The naming has
+// three shapes and a filter that catches only some of them has now gone wrong
+// in four separate scripts, so keep this one rule and reuse it.
+function isGoldenFixture(relPath) {
+  const base = relPath.split(/[/\\]/).pop();
+  return (
+    base.startsWith('GOLDEN.') ||
+    base.endsWith('.golden.json') ||
+    relPath.includes('/golden/') ||
+    relPath.includes('\\golden\\')
+  );
+}
+
 const args = process.argv.slice(2);
 const remote = args.includes('--remote');
 const targets = args.filter((a) => !a.startsWith('--'));
@@ -97,6 +110,12 @@ for (const repo of repos) {
   for (const rel of files) {
     if (!TEXT_EXT.test(rel)) continue;
     if (rel.includes('node_modules') || rel.includes('/results/')) continue;
+    // Golden fixtures are reference corpora, not documents that pin a digest.
+    // They also contain adversarial strings on purpose, and one of them is a
+    // 64-character run of the letter a, which matches a hex-digest pattern
+    // exactly. Scanning them produces a false failure and teaches the reader
+    // to distrust this check.
+    if (isGoldenFixture(rel)) continue;
 
     let text;
     try {

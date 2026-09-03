@@ -1,0 +1,218 @@
+{
+  "codec_version": "0.5",
+  "maps": [
+    {
+      "id": "deepseek-ai/deepseek-r1",
+      "url": "https://cdn.jsdelivr.net/gh/wdunn001/codec-maps@main/maps/deepseek-ai/deepseek-r1.json",
+      "hash": "sha256:aee0a1d5c1faabcdf30483b226d4cfe0816714d888167070697e002efdd0ccb2",
+      "vocab_size": 128815,
+      "encoder": "byte_level",
+      "tool_calling": "deepseek_r1",
+      "published_at": "2026-09-01T17:27:24.313Z"
+    },
+    {
+      "id": "deepseek-ai/deepseek-v3",
+      "url": "https://cdn.jsdelivr.net/gh/wdunn001/codec-maps@main/maps/deepseek-ai/deepseek-v3.json",
+      "hash": "sha256:855301791d502307e315c0ed68705d5705f69b8c0a5c2707bb4d62be6c351cd0",
+      "vocab_size": 128815,
+      "encoder": "byte_level",
+      "tool_calling": "deepseek_v3",
+      "published_at": "2026-05-08T20:42:33.564Z"
+    },
+    {
+      "id": "google/gemma-1",
+      "url": "https://cdn.jsdelivr.net/gh/wdunn001/codec-maps@main/maps/google/gemma-1.json",
+      "hash": "sha256:ac805231d73eba2c1b7621998cda18705dab6f32a47267c1ac6201da4ac9f691",
+      "vocab_size": 256000,
+      "encoder": "metaspace",
+      "published_at": "2026-05-06T07:10:37.869Z"
+    },
+    {
+      "id": "google/gemma-2",
+      "url": "https://cdn.jsdelivr.net/gh/wdunn001/codec-maps@main/maps/google/gemma-2.json",
+      "hash": "sha256:d5aad63f8c3b4b63ebf29391274f745db308a522b64ed4de9a148d559a8ef799",
+      "vocab_size": 256000,
+      "encoder": "metaspace",
+      "published_at": "2026-05-06T07:10:34.308Z"
+    },
+    {
+      "id": "google/gemma-3",
+      "url": "https://cdn.jsdelivr.net/gh/wdunn001/codec-maps@main/maps/google/gemma-3.json",
+      "hash": "sha256:d4011a6bf9b6b70f041a5eaf74b62c611221f8f9aae32c82912ac8311d48d6fc",
+      "vocab_size": 262145,
+      "encoder": "metaspace",
+      "published_at": "2026-09-01T17:27:23.158Z"
+    },
+    {
+      "id": "huggingfacetb/smollm2",
+      "url": "https://cdn.jsdelivr.net/gh/wdunn001/codec-maps@main/maps/huggingfacetb/smollm2.json",
+      "hash": "sha256:f0d6e06829bafb6f236d601a0984abf2138f4bf8b74750d6a3ab8d61f0077728",
+      "vocab_size": 49152,
+      "encoder": "byte_level",
+      "published_at": "2026-05-08T20:42:34.952Z"
+    },
+    {
+      "id": "meta-llama/llama-2",
+      "url": "https://cdn.jsdelivr.net/gh/wdunn001/codec-maps@main/maps/meta-llama/llama-2.json",
+      "hash": "sha256:1d35fe6e643b0129d8d376a25391deb7c7104dcb3f445083f87a5c4605e13ff6",
+      "vocab_size": 32000,
+      "encoder": "metaspace",
+      "published_at": "2026-05-06T07:10:32.358Z"
+    },
+    {
+      "id": "meta-llama/llama-3",
+      "url": "https://cdn.jsdelivr.net/gh/wdunn001/codec-maps@main/maps/meta-llama/llama-3.json",
+      "hash": "sha256:1df0d6a894b844712979207a0521c3887026f3dde427fb75b2984307a57d797f",
+      "vocab_size": 128256,
+      "encoder": "byte_level",
+      "published_at": "2026-05-06T07:10:31.769Z"
+    },
+    {
+      "id": "meta-llama/llama-4",
+      "url": "https://cdn.jsdelivr.net/gh/wdunn001/codec-maps@main/maps/meta-llama/llama-4.json",
+      "hash": "sha256:fc1f3e0f8a889ae6d9a17300964144481b0dd55dbc41cc042cb4c75cf6d2e6f7",
+      "vocab_size": 201135,
+      "encoder": "byte_level",
+      "published_at": "2026-09-01T17:15:21.233Z"
+    },
+    {
+      "id": "microsoft/phi-3",
+      "url": "https://cdn.jsdelivr.net/gh/wdunn001/codec-maps@main/maps/microsoft/phi-3.json",
+      "hash": "sha256:016c18a3c6ebc54f6121db8aea316856beaa278f5af9139806b70481b8bcab67",
+      "vocab_size": 32011,
+      "encoder": "metaspace",
+      "published_at": "2026-05-08T20:42:32.272Z"
+    },
+    {
+      "id": "microsoft/phi-4-mini",
+      "url": "https://cdn.jsdelivr.net/gh/wdunn001/codec-maps@main/maps/microsoft/phi-4-mini.json",
+      "hash": "sha256:1ae5bed42e9589ada3fb986e98e09be735d4956991892eef2f5c440ecaa0af0d",
+      "vocab_size": 200029,
+      "encoder": "byte_level",
+      "published_at": "2026-09-01T18:56:12.213Z"
+    },
+    {
+      "id": "microsoft/phi-4",
+      "url": "https://cdn.jsdelivr.net/gh/wdunn001/codec-maps@main/maps/microsoft/phi-4.json",
+      "hash": "sha256:dafb291914b9df318079e63b9dc7d9deefe82a2fe8c3a10e04493dfad5ef99b5",
+      "vocab_size": 100352,
+      "encoder": "byte_level",
+      "published_at": "2026-05-08T20:42:32.835Z"
+    },
+    {
+      "id": "mistralai/codestral",
+      "url": "https://cdn.jsdelivr.net/gh/wdunn001/codec-maps@main/maps/mistralai/codestral.json",
+      "hash": "sha256:da65878a6ccb63b51059e24cb2ec31d4892078f3e962b0581fc0d37095327e7c",
+      "vocab_size": 32768,
+      "encoder": "metaspace",
+      "published_at": "2026-05-08T20:42:34.563Z"
+    },
+    {
+      "id": "mistralai/mistral-nemo",
+      "url": "https://cdn.jsdelivr.net/gh/wdunn001/codec-maps@main/maps/mistralai/mistral-nemo.json",
+      "hash": "sha256:6d8ab3008e5dbee6c44415bb3e657d72373e95ccd50a0c72700202c42d0ad7b2",
+      "vocab_size": 131072,
+      "encoder": "byte_level",
+      "published_at": "2026-05-08T20:42:31.266Z"
+    },
+    {
+      "id": "mistralai/mistral-v3",
+      "url": "https://cdn.jsdelivr.net/gh/wdunn001/codec-maps@main/maps/mistralai/mistral-v3.json",
+      "hash": "sha256:2bdb91583c804301a11873ec16e9fec57af54e4d16a20e7f770510fca5e1d137",
+      "vocab_size": 32768,
+      "encoder": "metaspace",
+      "published_at": "2026-05-08T20:42:30.689Z"
+    },
+    {
+      "id": "mistralai/mixtral",
+      "url": "https://cdn.jsdelivr.net/gh/wdunn001/codec-maps@main/maps/mistralai/mixtral.json",
+      "hash": "sha256:cc407d56c902fbe40af34ca585f70c1271227f3167657f8096fe70446bcf9eff",
+      "vocab_size": 32000,
+      "encoder": "metaspace",
+      "published_at": "2026-05-08T20:42:31.800Z"
+    },
+    {
+      "id": "openai/cl100k_base",
+      "url": "https://cdn.jsdelivr.net/gh/wdunn001/codec-maps@main/maps/openai/cl100k_base.json",
+      "hash": "sha256:6b78c1733c1eee157b2eced71d6d5ccc47e3e9454f9d8d62a90bd482493a9a80",
+      "vocab_size": 100261,
+      "encoder": "byte_level",
+      "published_at": "2026-05-10T23:34:40.918Z"
+    },
+    {
+      "id": "openai/o200k_base",
+      "url": "https://cdn.jsdelivr.net/gh/wdunn001/codec-maps@main/maps/openai/o200k_base.json",
+      "hash": "sha256:d6a6a67a3674a12ab768f14b7d39b12fd924f2f1caa33778cabb5dc3c4d0ee77",
+      "vocab_size": 200000,
+      "encoder": "byte_level",
+      "published_at": "2026-05-10T23:34:42.734Z"
+    },
+    {
+      "id": "openai/o200k_harmony",
+      "url": "https://cdn.jsdelivr.net/gh/wdunn001/codec-maps@main/maps/openai/o200k_harmony.json",
+      "hash": "sha256:64c94fa13eb9fe6f3b99b2325225fb1210b1b821772c3cb84bff31c8dd48e92d",
+      "vocab_size": 201088,
+      "encoder": "byte_level",
+      "tool_calling": "custom",
+      "published_at": "2026-09-01T00:00:00.000Z"
+    },
+    {
+      "id": "openai/p50k_base",
+      "url": "https://cdn.jsdelivr.net/gh/wdunn001/codec-maps@main/maps/openai/p50k_base.json",
+      "hash": "sha256:7926b61dcae907cada36ffdc40872663fcbd0bffb71ecdc39461492153c42ab9",
+      "vocab_size": 50281,
+      "encoder": "byte_level",
+      "published_at": "2026-05-10T23:34:43.250Z"
+    },
+    {
+      "id": "openai/p50k_edit",
+      "url": "https://cdn.jsdelivr.net/gh/wdunn001/codec-maps@main/maps/openai/p50k_edit.json",
+      "hash": "sha256:427b0db08d91d207539b19bcfad382af3aeb3c84ab9701723ac9337fab7c94ff",
+      "vocab_size": 50284,
+      "encoder": "byte_level",
+      "published_at": "2026-05-10T23:34:43.577Z"
+    },
+    {
+      "id": "openai/r50k_base",
+      "url": "https://cdn.jsdelivr.net/gh/wdunn001/codec-maps@main/maps/openai/r50k_base.json",
+      "hash": "sha256:bbbb06e4f44c0317b3282ec98fb07991694ba3d4e82b88d7e77fb44b9209ff32",
+      "vocab_size": 50257,
+      "encoder": "byte_level",
+      "published_at": "2026-05-10T23:34:43.895Z"
+    },
+    {
+      "id": "qwen/qwen2-original",
+      "url": "https://cdn.jsdelivr.net/gh/wdunn001/codec-maps@main/maps/qwen/qwen2-original.json",
+      "hash": "sha256:1d01f1ba33cb6d6fb05336b29271f1e49d25789985319df7aec48efb35738361",
+      "vocab_size": 151646,
+      "encoder": "byte_level",
+      "published_at": "2026-09-01T18:54:33.529Z"
+    },
+    {
+      "id": "qwen/qwen2",
+      "url": "https://cdn.jsdelivr.net/gh/wdunn001/codec-maps@main/maps/qwen/qwen2.json",
+      "hash": "sha256:62c2f94fcbdb9b49d51632314e64aa65894496bc39751cb90866049657a262ad",
+      "vocab_size": 151665,
+      "encoder": "byte_level",
+      "tool_calling": "qwen25",
+      "published_at": "2026-05-08T20:42:30.212Z"
+    },
+    {
+      "id": "qwen/qwen3",
+      "url": "https://cdn.jsdelivr.net/gh/wdunn001/codec-maps@main/maps/qwen/qwen3.json",
+      "hash": "sha256:6fd73e87971e46061e18b866664c5b2fc78a788934a7b0b8d8acdd903993d0ac",
+      "vocab_size": 151669,
+      "encoder": "byte_level",
+      "tool_calling": "qwen25",
+      "published_at": "2026-09-01T17:17:19.264Z"
+    },
+    {
+      "id": "tiiuae/falcon",
+      "url": "https://cdn.jsdelivr.net/gh/wdunn001/codec-maps@main/maps/tiiuae/falcon.json",
+      "hash": "sha256:5c4502a6d44bebe5a903e499be44ce19e1be22405ebb82d0997a66098889493a",
+      "vocab_size": 65024,
+      "encoder": "byte_level",
+      "published_at": "2026-05-08T20:42:34.146Z"
+    }
+  ]
+}

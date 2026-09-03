@@ -1,0 +1,93 @@
+# Registry integrity gates.
+#
+# index.json shipped as a zero-byte file on main and was served that way from
+# raw.githubusercontent and the jsDelivr CDN while the README told clients to
+# read it. Separately, the sha256 pinned in the README and in every downstream
+# doc went stale across three revisions of maps/qwen/qwen2.json and two of
+# maps/meta-llama/llama-3.json, so @codecai/web's loadMap() threw
+# TokenizerMapHashMismatchError on the published quickstart.
+#
+# Both classes are mechanical. Both are gated here.
+
+name: ci
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  registry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      # Rebuilds index.json from the maps on disk and fails when the committed
+      # file differs. Catches an empty index, a map added without an index
+      # entry, and a map edited without its hash being refreshed.
+      - name: index.json is current
+        run: node scripts/build-index.mjs --check
+
+      # Every sha256 pinned in a document must belong to a published map.
+      - name: pinned map digests resolve
+        run: node scripts/check-doc-hashes.mjs
+
+  prose:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: install test dependencies
+        run: python -m pip install --quiet pytest
+
+      # Regression tests for prose-lint.py and prose-gate.py themselves: a
+      # fence-block line-counter bug, a markdown bullet-offset bug, a gate
+      # subprocess encoding crash, and the gate's blocking/advisory
+      # classifier. Runs before the gate is trusted to grade the docs below.
+      - name: regression tests for the prose tools
+        run: python -m pytest scripts/test_prose_tools.py -v
+
+      # COMMERCIAL.md is excluded on purpose. It is licence text, where the
+      # exact wording is the product and a readability edit is a legal change.
+      - name: house writing rules
+        run: |
+          python scripts/prose-gate.py $(git ls-files '*.md' | grep -v '^COMMERCIAL.md$')
+
+  aliases:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      # Each pinned alias needs one 5-10 MB tokenizer.json fetch from
+      # huggingface.co, and anonymous traffic there is rate-limited.
+      # Persisting the cache across runs is what keeps this job fast and
+      # keeps it from tripping that limit on every push and every PR.
+      - uses: actions/cache@v4
+        with:
+          path: .cache/tokenizer-json
+          key: tokenizer-json-${{ hashFiles('scripts/check-aliases.mjs') }}
+          restore-keys: tokenizer-json-
+
+      # Checks a pinned subset of named-variant aliases (QwQ, DeepSeek-R1,
+      # Mixtral-8x22B-Instruct, ...) against the real tokenizer.json of the
+      # model each one names, failing on a special-token divergence even
+      # when the base vocabulary matches. See the header of
+      # scripts/check-aliases.mjs for the full alias table this pinned
+      # subset stands in for, and why CI does not run the full table.
+      - name: pinned aliases match their family map
+        run: node scripts/check-aliases.mjs --check

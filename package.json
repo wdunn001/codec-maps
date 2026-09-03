@@ -5,7 +5,11 @@
   "type": "module",
   "scripts": {
     "fetch": "node --import tsx/esm scripts/fetch.ts",
-    "validate": "node --import tsx/esm scripts/validate.ts"
+    "build-index": "node scripts/build-index.mjs",
+    "check-index": "node scripts/build-index.mjs --check",
+    "check-doc-hashes": "node scripts/check-doc-hashes.mjs",
+    "check-aliases": "node scripts/check-aliases.mjs --check",
+    "validate": "npm run check-index && npm run check-doc-hashes && npm run check-aliases"
   },
   "dependencies": {
     "@codecai/web": "^0.1.0"

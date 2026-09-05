@@ -14,8 +14,8 @@ the `maps/` directory.
 Tokenizer maps in `maps/` are derived from each upstream model's tokenizer
 files and inherit the license of the source model (e.g., Llama Community
 License, Apache-2.0, Qwen Research License, OpenAI usage terms, etc.). If
-you redistribute or commercially exploit an individual map, you must
-comply with that map's upstream license, not this one. Quasarke LLC has
+you redistribute or commercially exploit an individual map, that map's
+upstream license governs. This License does not. Quasarke LLC has
 no power to relicense upstream vendor data, and this License does not
 attempt to.
 
@@ -50,7 +50,7 @@ A commercial license removes the revenue threshold and provides:
 
 A commercial license from Quasarke LLC does **not** grant you any
 additional rights in the `maps/` data; that data is governed by upstream
-vendor licenses, which you must comply with separately.
+vendor licenses. You must comply with those separately.
 
 ## Pricing
 

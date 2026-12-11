@@ -1,13 +1,14 @@
 # Commercial Licensing
 
-codec-maps is published under the [Business Source License 1.1](LICENSE)
-(BSL 1.1) by Quasarke LLC. The BSL is a source-available license, **not**
-an OSI-approved open source license. Each release auto-converts to Apache
-License 2.0 four years after its publication.
+codec-maps is published under the [GNU Affero General Public License v3.0
+or later](LICENSE) (AGPLv3) by Quasarke LLC. AGPLv3 is a free, OSI-approved
+open source license with a copyleft and network-use clause: anyone who
+runs a modified version of the Licensed Work as a network service must
+offer the source of their modified version to the users of that service.
 
 ## Important: scope of this license
 
-The BSL 1.1 covers **only** the conversion scripts, schema documentation,
+AGPLv3 covers **only** the conversion scripts, schema documentation,
 and index files in this repository. It does **not** cover the contents of
 the `maps/` directory.
 
@@ -21,30 +22,24 @@ attempt to.
 
 ## When you do NOT need a commercial license (for the Licensed Work)
 
-You may use, copy, modify, and redistribute the Licensed Work (i.e., the
-non-`maps/` parts of this repository) at no cost for any of the following:
-
-- **Any non-production use.** Development, evaluation, internal testing,
-  research, education, personal projects, demos, and benchmarks are always
-  free.
-- **Production use by smaller organizations.** You may use the Licensed
-  Work in production if your annual gross revenue, combined across you and
-  all of your affiliates, is **less than US $5,000,000**.
-
-"Affiliates" means any entity that controls, is controlled by, or is under
-common control with you, where "control" means ownership of more than 50%
-of the voting securities or equivalent interests. The full text of the
-Additional Use Grant is in [LICENSE](LICENSE).
+AGPLv3 is free for everyone, with no revenue threshold and no production
+carve-out. You may use, copy, modify, and redistribute the Licensed Work
+(i.e., the non-`maps/` parts of this repository) at no cost, including in
+production and as a network service, as long as your use complies with
+AGPLv3, most notably: you are willing to release the source of any
+modified version you run as a service.
 
 ## When you DO need a commercial license (for the Licensed Work)
 
-You need a commercial license from Quasarke LLC if you want to use the
-Licensed Work in production and your organization (combined with
-affiliates) has annual gross revenue of **US $5,000,000 or more**.
+You need a commercial license from Quasarke LLC if AGPLv3's terms do not
+work for your organization, typically because you want to run a modified
+version of the Licensed Work as a network service, or embed it in a
+product, without releasing your modifications under AGPLv3.
 
-A commercial license removes the revenue threshold and provides:
+A commercial license removes the AGPLv3 copyleft and network-use
+obligations and provides:
 
-- Production use rights without the BSL revenue cap.
+- Production use rights without AGPLv3's share-alike requirement.
 - Written terms suitable for enterprise procurement and legal review.
 - Optional add-ons (support, indemnification, etc.) on request.
 
@@ -75,11 +70,10 @@ We typically respond within a few business days.
 
 ## Notes
 
-- Commits made before the relicense remain available under their original
-  license (MIT) for anyone who already has them. The relicense applies to
-  all future commits and releases of the Licensed Work.
-- The BSL change is restricted to the non-`maps/` portions of this
+- Commits made before this relicense remain available under their original
+  license (MIT or BUSL-1.1, depending on when they were published) for
+  anyone who already has them. The relicense to AGPLv3 applies to all
+  future commits and releases of the Licensed Work.
+- The AGPLv3 change is restricted to the non-`maps/` portions of this
   repository. The `maps/` directory's licensing is unchanged by this
   relicense.
-- "Business Source License" is a trademark of MariaDB Corporation Ab. The
-  BSL 1.1 license text is used here under the terms granted by MariaDB.

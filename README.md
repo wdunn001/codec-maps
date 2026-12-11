@@ -262,4 +262,4 @@ wire-additive over v0.3).
 
 Maps in this repo are derived from each model's tokenizer file and inherit
 the license of the source model. The conversion scripts and this
-documentation are MIT. See [`LICENSE`](./LICENSE).
+documentation are AGPL-3.0-or-later. See [`LICENSE`](./LICENSE).
